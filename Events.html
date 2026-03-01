@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events. SidCup Family Golf</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link
+    rel="shortcut icon"
+    href="https://sidcupfamilygolf.com/wp-content/themes/puttosaurus/favicons/favicon-32x32.png"
+    type="image/x-icon"/>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    </style>
+
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-style: italic; */
+    font-family: "PT Serif", serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    color: #fff;
+}
+
+
+
+/* Nav:*/
+#nav{
+    display: flex;
+    /* background:black; */
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    height: 130px;
+    width: 100%;
+    padding: 0 90px;
+    position: fixed;
+    z-index: 99;
+}
+#nav a{
+    text-decoration: none;
+}
+#nav img{
+    width: 90px;
+    height: 100px;
+    transition: all ease 0.4s;
+}
+#nav img:hover{
+    transform: scale(0.9);
+
+}
+#nav h4{
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.5s;
+    /* background: none; */
+}
+#nav #main{
+    background-color: transparent;
+    color: #95C11E;
+}
+#nav h4:hover{
+    color: #93c016;
+}
+
+#nav #div-btn{
+    margin-left: 30px;
+    gap: 40px;
+}
+#div-btn #btn{
+    width: 160px;
+    height:50px;
+    color: white;
+    background: black;
+    border: 2px solid #95C11E;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 4px;
+    transition: all ease 0.5s;
+    /* transform: translateY(30%); */
+}
+#div-btn #btn:hover{
+    background-color: #95C11E;
+    color:black; 
+    /* transform: translateY(0%); */
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+/* Curser:*/
+#curser{
+    background: #95C11E;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 99;
+    transition: all linear 0.2s;
+}
+#curser-blur{
+    background: #96c11e36;
+    width: 400px;
+    height: 400px;
+    filter: blur(50px);
+    border-radius: 50%;
+    position: fixed;
+    z-index: 9;
+    transition: all linear 0.6s;
+}
+
+
+
+
+
+/* Page1:*/
+#page1{
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* z-index: 9; */
+}
+#page1-in{
+    width: 35%;
+    height: 100%;
+    position:relative;
+    display: flex;
+    left: 70px;
+    justify-content: center;
+    flex-direction: column;
+    /* align-items: center; */
+    padding: 20px;
+}
+#page1-in h4{
+    position: relative;
+    top: 100px;
+    font-size: 20px;
+    color: #95C11E;
+    line-height: 44px;
+    text-transform: uppercase;
+}
+#page1-in h1{
+    top: 100px;
+    font-size: 80px;
+    padding-bottom: 30px;
+    padding-top: 5px;
+    line-height: 70px;
+    font-weight: 900;
+    text-transform: uppercase;
+    position:relative;
+    color: black;
+    cursor: pointer;
+    -webkit-text-stroke: 2px #95C11E;
+}
+#page1-in h1::before {
+    font-size: 80px;
+  content: "Events";
+  position:absolute;
+    z-index: 0;
+    bottom: 26px;
+    left: 5px;
+    color: #fff;
+    -webkit-text-stroke: 0;
+}
+#page1-in p{
+    position: relative;
+    top: 100px;
+    font-size: 20px;
+    line-height: 35px;
+    font-weight: 100;
+    padding-bottom: 30px;
+}
+#page1-in #PB{
+    position: relative;
+    font-size: 15px;
+    border: 1px solid #93c016;
+    width: 67%;
+    padding: 10px;
+    padding-top: 30px;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px 15px #96c11e18; 
+}
+#PB span{
+    position: relative;
+    font-size: 18px;
+    padding-right:8px ;
+    color: #93c016;
+    font-weight: 500;
+}
+#page1-img{
+    top: 50px;
+    position: relative;
+    width: 49%;
+    object-fit: cover;
+}
+#page1-img img{
+    width: 747px ;
+    height: 82vh;
+    border-radius: 20px;
+    object-fit: cover; 
+}
+@keyframes dropAndDisappear {
+  0% { transform: translateY(-50px); opacity: 0; } 
+  50% { transform: translateY(0); opacity: 1; }   
+  100% { transform: translateY(50px); opacity: 0; } 
+}
+#page1-img #arrow {
+  position: relative;
+  z-index: 10;
+  height: 200px;
+  width: 200px;
+  background-color: transparent;
+  border: 2px solid #95c11e;
+  position: absolute;
+  display: flex;
+  right: -7%;
+  bottom: -1%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all ease 0.5s;
+}
+#page1-img #arrow i {
+  font-size: 60px;
+  font-weight: 20;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  opacity: 1; 
+}
+#page1-img #arrow:hover {
+  scale: 0.5;
+  background-color: #95c11e;
+}
+#page1-img #arrow:hover i {
+  animation: dropAndDisappear 1s ease-in-out infinite;
+}
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+        box-shadow: 0px 5px 5px 5px #96c11e18;
+    }
+    50% {
+        transform: translateY(-17px);
+        box-shadow: 0px 0px 5px 5px #93c01680;
+    }
+}
+#page1-in a{
+    text-decoration: none;
+    color: #fff;
+}
+
+#page1-in #PB {
+    position: relative;
+    z-index: 10;
+    font-size: 15px;
+    border: 1px solid #93c016;
+    width: 40%;
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+    border-radius: 30px;
+    box-shadow: 0px 5px 5px 5px #96c11e18;
+    animation: bounce 1.5s infinite ease-in-out;
+    transition: all ease 0.5s;
+}
+
+#page1-in #PB:hover{
+    background-color: #95C11E;
+    color:black; 
+    transform: scale(1.1);
+}
+
+
+
+
+/* page2 */
+#page2{
+    width: 100%;
+    height: 70vh;
+    background: #000;
+}
+#Event-us{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 50px;
+    /* margin-top: 30px; */
+    position: relative;
+    top: 100px;
+    z-index: 10;
+}
+#imagee{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px 15px #96c11e33; 
+    /* transition: all ease 0.5s; */
+}
+#imagee:hover{
+    transform: scale(1.9);
+}
+#Event-in{
+    width: 50%;
+    align-items: center;
+    text-align: center;
+}
+#Event-in h2{
+    font-size: 50px;
+    font-weight: 900;
+    text-transform: uppercase;
+    padding: 20px;
+}
+#Event-in p{
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 30px;
+    padding: 10px;
+}
+
+
+
+
+
+
+/* page3 */
+#page3{
+    width: 100%;
+    height: 40vh;
+    background: #000;
+}
+#green-box{
+    width: 100%;
+    height: 20vh;
+    background: linear-gradient(to left bottom,#119f3a,#ace022);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#green-box img{
+    width: 200px;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+#green-box h4{
+    width: 50%;
+    font-size: 30px;
+    color: black;
+    text-transform: uppercase;
+    font-weight: 900;
+    line-height: 44px;
+    text-align: center;
+    align-items: center;
+}
+
+
+
+
+
+
+/* Page4: */
+#page4{
+  height: 30vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 70px;
+  position: relative;
+  background-color: #000;
+}
+#elem {
+    height: 60%;
+    width: 26%;
+    overflow: hidden;
+    border-radius: 20px;
+    position: relative;
+}
+#elem h2 {
+    height: 100%;
+    /* top: -10px; */
+    width: 100%;
+    background-color: #95c11e; 
+    display: flex;
+    object-fit: cover;
+    border-radius: 20px;
+    color: #000;
+    font-weight: 800;
+    align-items: center;
+    justify-content: center;
+    transition: all ease 0.5s;
+    font-size: 35px;
+    position: absolute;
+    z-index: 15;
+}
+#elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: all ease 0.5s;
+    scale: 1.1;
+    position: relative;
+    z-index: 14;
+}
+#elem:hover h2 {
+    color: #fff;
+    background-color: transparent;
+}
+#elem:hover img {
+    scale: 1;
+}
+#page4 h1{
+    position: absolute;
+    z-index: 10;
+    font-size: 80px;
+    font-weight: 900;
+    top: -10%;
+    -webkit-text-stroke: 1px #fff;
+    color: #000;
+    z-index: 10;
+}
+#page4 h1:hover{
+    -webkit-text-stroke: 1px #95C11E;
+}
+
+
+
+
+/* Footer: */
+#footer{
+    height: 40vh;
+    width: 100%;
+    background: linear-gradient(to left bottom, #119f3a 0%, #a3d421 80%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 120px;
+    padding: 0 100px;
+    font-family: "PT Serif", serif;
+}
+#footer #main1{
+  font-size: 22px;
+  font-weight: bolder;
+  color: white;
+  margin-bottom: 5px;
+}
+#footer > img{
+    position: absolute;
+    left: 0;
+    height: 100%;
+    z-index: 0;
+}
+#f1 img{
+    height: 90px;
+    transition: all ease 0.4s;
+}
+#f1 img:hover{
+    transform: scale(0.9);
+
+}
+#f1 .fa {
+    padding: 0;
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 30px;
+    width: 30px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.5s;
+}
+#f1 .fa:hover {
+    opacity: 0.7;
+    color: #fff;
+}
+.fa-facebook {
+    color: #000;
+}
+.fa-instagram{
+    color: #000;
+}
+#f1,
+#f2,
+#f3,
+#f4{
+    width: fit-content;
+    position: relative;
+    z-index: 99;
+}
+#f2 h3{
+    font-size: 22px;
+    font-weight: bolder;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 900;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+#f2 h3:hover{
+    color: #fff;
+}
+#f3 h3{
+  font-size: 22px;
+  font-weight: bolder;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #000;
+  font-weight: 800;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+#f3 h3:hover{
+    color: #fff;
+}
+#f4 p{
+    font-size: 1vw;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 600;
+    line-height: 3px;
+    margin-bottom: 0px;
+    bottom: 0;
+    cursor: pointer;
+}
+#f4 h4{
+  margin-top: 7px;
+  font-size: 20px;
+  color: #000;
+  cursor: pointer;
+  font-weight: 800;
+  transition: all 0.5s;
+}
+#f4 h4:hover{
+    color: #fff;
+}
+#f5 {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 300;
+    position: absolute;
+    padding: 20px;
+    bottom: 10px;
+    left: 37%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    color: #000;
+    justify-content: center;
+    gap: 10px; 
+    cursor: pointer;
+}
+#f5 p, #f5 a {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#f5 a:hover {
+    text-decoration: underline;
+}
+#footer a{
+  text-decoration: none;
+}
+#Revisit {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #95C11E;
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    /* z-index: 9999; */
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+    
+    <!-- Nav: -->
+    <div id="nav">
+        <a href="indax.html"><img width="98" height="74" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/logo-white.svg" class="attachment-full size-full" alt="SFG Logo" decoding="async" loading="eager"></a>
+        <a href="Toptracer Range.html"><h4>Toptracer Range</h4></a>
+        <a href="Golf lessons.html"><h4>Golf Lessons</h4></a>
+        <a href="Adventure Golf.html"><h4>Adventure Golf</h4></a>
+        <a href="Café.html"><h4>Café</h4></a>
+        <a href="Events.html"><h4  id="main">Events</h4></a>
+
+        <div id="div-btn">
+            <a href="https://bookings.sidcupfamilygolf.com/book"><button id="btn">BOOK RANGE</button></a>
+            <a href="https://www.mrmulligan.com/venues/sidcup"><button id="btn">BOOK GOLF</button></a>
+        </div>
+    </div>
+
+
+
+    <!-- Curser: -->
+    <div id="curser"></div>
+    <div id="curser-blur"></div>
+
+
+
+
+    <div id="main">
+
+        <!-- Page1: -->
+        <div id="page1">
+            <div id="page1-in">
+                <h4>SFG Toptracer</h4>
+                <h1>Events</h1>
+                <p>Compete against other range goers in various game types on our Toptracer range. <br>
+                    Keep an eye out on our socials, website and on the range for upcoming competitions.
+                </p>
+                <a href="https://bookings.sidcupfamilygolf.com/book"><p id="PB">BOOK A BAY</p></a>
+            </div>
+            <div id="page1-img">
+                <img width="1920" height="1280" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2024/03/SFG-Events-Page-Column-Images3.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+                <div id="arrow">
+                    <i class="ri-arrow-down-line"></i>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- page2 -->
+        <div id="page2">
+            <div id="Event-us">
+                <img id="imagee" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2024/03/SFG-Events-Page-Column-Images-300x200.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+            <div id="Event-in">
+                <h2>SFG Events</h2>
+                <p>We want to unleash your inner competitive golfer…Leagues are a set of weekly, biweekly or monthly competitions where you have the opportunity to go head-to-head with other likeminded golfers and battle it out for the top spot! The game modes consist of Nearest the Pin, Longest Drive, Approach Challenge and Points Game although, we may throw in the occasional virtual golf game at St Andrews.</p>
+            </div>
+            <img id="imagee" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2024/03/SFG-Events-Page-Column-Images3-300x200.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+            </div>
+        </div>
+
+
+
+
+        <!-- page3 -->
+        <div id="page3">
+            <div id="green-box">
+                <img decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="Dots Decoration">
+                <h4>🏆 Leaderboard Coming Soon 🏆</h4>
+                <img decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="Dots Decoration">
+            </div>
+        </div>
+
+
+
+
+        <!-- Page4: -->
+      <div id="page4">
+        <h1>EXPLOPRE WHAR ELSE WE DO</h1>
+        <div id="elem">
+            <h2>Toptracer Range</h2>
+            <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-toptracer-1024x683.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+        </div>
+
+        <div id="elem">
+            <h2>CAFE</h2>
+            <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-5-1002x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+        </div>
+
+        <div id="elem">
+            <h2>ADVENTURE GOLF</h2>
+            <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-ag-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+        </div>
+    </div>
+
+
+
+
+    <!-- Footer: -->
+    <div id="footer">
+      <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-footer.svg"alt=""/>
+
+      <div id="f1">
+        <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/logo-white.svg"alt=""/> <br>
+        <a href="#" class="fa fa-facebook"></a>
+        <a href="#" class="fa fa-instagram"></a>
+      </div>
+
+      <div id="f2">
+        <a href="Toptracer Range.html"><h3>Toptracer Range</h3></a>
+        <a href="Adventure Golf.html"><h3>Crazy Golf</h3></a>
+        <a href="Café.html"><h3>Café</h3></a>
+      </div>
+
+      <div id="f3">
+        <a href="Events.html"><h3  id="main1">EVENTS</h3></a>
+        <a href="Golf lessons.html"><h3>GOLF LESSONS</h3></a>
+        <a href="#"><h3>CONTACT US</h3></a>
+    </div>
+
+      <div id="f4">
+          <p>A20, SIDCUP BYPASS</p> <br/>
+          <p>CHISLEHURST </p> <br/>
+          <p>KENT </p> <br/>
+          <p>BR7 6RP </p> <br/>
+          <p>TEL: 0208 309 0181 </p>
+          <a href="https://www.google.co.uk/maps/place/Sidcup+Family+Golf/@51.4315106,0.0771001,15z/data=!4m6!3m5!1s0x47d8abfd060438a7:0x1d7137d3e754b75a!8m2!3d51.4315106!4d0.0771001!16s%2Fg%2F1trqggsk?entry=ttu&g_ep=EgoyMDI1MDIxMi4wIKXMDSoASAFQAw%3D%3D"><h4>GET DIRECTIONS</h4></a>
+      </div>
+
+      <div id="f5"> 
+          <p>Copyright © 2023 Adventure Leisure Ltd. All rights reserved.</p>
+          <a href="#">Privacy Policy</a>&#124; 
+          <a href="#">Terms And Conditions</a>&#124; 
+          <a href="#">Gender Pay Gap</a>
+      </div>
+  </div>
+
+  <img id="Revisit" width="50" src="https://cdn-cookieyes.com/assets/images/revisit.svg" alt="Revisit consent button">
+
+
+    </div>
+
+
+
+
+    
+    <!-- Links of js: -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+<script>
+
+//Nav:      
+gsap.to("#nav", {
+    backgroundColor: "#000",
+    duration: 0.5,
+    height: "110px",
+    scrollTrigger: {
+      trigger: "#nav",
+      scroller: "body",
+      // markers:true,
+      start: "top -10%",
+      end: "top -11%",
+      scrub: 1,
+    },
+});
+  
+
+
+//Main:  
+gsap.to("#main", {
+    backgroundColor: "#000",
+    scrollTrigger: {
+      trigger: "#main",
+      scroller: "body",
+      // markers: true,
+      start: "top -25%",
+      end: "top -70%",
+      scrub: 2,
+    },
+});
+
+
+
+
+//Curser:  
+var curser = document.querySelector('#curser')
+document.addEventListener('mousemove',function(dets){
+    curser.style.left = dets.x+30 + 'px';
+    curser.style.top = dets.y + 'px';
+});
+var curserBlur = document.querySelector('#curser-blur')
+document.addEventListener('mousemove',function(dets){
+    curserBlur.style.left = dets.x -200 + 'px';
+    curserBlur.style.top = dets.y -200 + 'px';
+});
+
+
+
+
+//Cricle Button:  
+var h4 = document.querySelectorAll('#nav h4 ,img ,button');
+h4.forEach(function(elem){
+  elem.addEventListener('mouseenter',function(){
+    curser.style.scale = 3;
+    curser.style.border = '1px solid #fff';
+    curser.style.borderRadius = '50%';
+    curser.style.background = 'transparent';
+  })
+});
+var h4 = document.querySelectorAll('#nav h4 ,img ,button');
+h4.forEach(function(elem){
+  elem.addEventListener('mouseleave',function(){
+    curser.style.scale = 1;
+    curser.style.border = '0px solid #95c11e';
+    curser.style.borderRadius = '50%';
+    curser.style.background = '#95c11e';
+    curser.transition =" all linear 0.0s";
+  })
+});
+
+
+
+
+
+
+//page2
+gsap.from("#Event-us img,#Event-in", {
+  y: 90,
+  opacity: 0,
+  duration: 1,
+  scrollTrigger: {
+    trigger: "#Event-us",
+    scroller: "body",
+    // markers:true,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  },
+});
+gsap.from("#Event-us img", {
+  scale: 0.8,
+  duration: 1,
+  // stagger: 0.1,
+  scrollTrigger: {
+    trigger: "#Event-us img",
+    scroller: "body",
+    // markers:false,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  }
+});
+
+
+
+//page3
+gsap.from("#green-box", {
+  y: 90,
+  opacity: 0,
+  duration: 1,
+  scrollTrigger: {
+  trigger: "#green-box",
+  scroller: "body",
+  start: "top 70%",
+  end: "top 65%",
+  scrub: 2,
+  },
+});
+
+
+
+
+///Page4:    
+gsap.from("#page4 h1", {
+  y: 100,
+  scrollTrigger: {
+  trigger: "#page4 h1",
+  scroller: "body",
+  // markers:true,
+  start: "top 85%",
+  end: "top 60%",
+  scrub: 3,
+  },
+});
+
+</script>
+</body>
+</html>

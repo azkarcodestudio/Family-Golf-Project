@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toptracer Range. SidCup Family Golf</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link
+    rel="shortcut icon"
+    href="https://sidcupfamilygolf.com/wp-content/themes/puttosaurus/favicons/favicon-32x32.png"
+    type="image/x-icon"/>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    </style>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-style: italic; */
+    font-family: "PT Serif", serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    color: #fff;
+}
+
+
+
+/* Nav:*/
+#nav{
+    display: flex;
+    /* background:black; */
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    height: 130px;
+    width: 100%;
+    padding: 0 90px;
+    position: fixed;
+    z-index: 99;
+}
+#nav a{
+    text-decoration: none;
+}
+#nav img{
+    width: 90px;
+    height: 100px;
+    transition: all ease 0.4s;
+}
+#nav img:hover{
+    transform: scale(0.9);
+
+}
+#nav h4{
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.5s;
+    /* background: none; */
+}
+#nav #main{
+    color: #95C11E;
+}
+#nav h4:hover{
+    color: #93c016;
+}
+
+#nav #div-btn{
+    margin-left: 50px;
+    gap: 40px;
+}
+#div-btn #btn{
+    width: 160px;
+    height:50px;
+    color: white;
+    background: black;
+    border: 2px solid #95C11E;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 4px;
+    transition: all ease 0.5s;
+    /* transform: translateY(30%); */
+}
+#div-btn #btn:hover{
+    background-color: #95C11E;
+    color:black; 
+    /* transform: translateY(0%); */
+    transform: scale(1.1);
+}
+
+
+
+/* Curser:*/
+#curser{
+    background: #95C11E;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 99;
+    transition: all linear 0.2s;
+}
+#curser-blur{
+    background: #96c11e36;
+    width: 400px;
+    height: 400px;
+    filter: blur(50px);
+    border-radius: 50%;
+    position: fixed;
+    z-index: 6;
+    transition: all linear 0.6s;
+}
+
+
+
+/* Main:*/
+#main{
+    background: rgba(0,0,0,0.37);
+    position: relative;
+}
+
+
+
+/* Page1:*/
+#page1{
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* z-index: 9; */
+}
+#page1-in{
+    width: 35%;
+    height: 100%;
+    position:relative;
+    display: flex;
+    left: 70px;
+    justify-content: center;
+    flex-direction: column;
+    /* align-items: center; */
+    padding: 20px;
+}
+#page1-in h4{
+  position: relative;
+    top: 100px;
+    font-size: 20px;
+    color: #95C11E;
+    line-height: 44px;
+    text-transform: uppercase;
+}
+#page1-in h1{
+    top: 100px;
+    font-size: 70px;
+    padding-bottom: 30px;
+    padding-top: 5px;
+    line-height: 70px;
+    font-weight: 900;
+    text-transform: uppercase;
+    position:relative;
+    color: black;
+    cursor: pointer;
+    -webkit-text-stroke: 2px #95C11E;
+}
+#page1-in h1::before {
+  content: "Toptracer Range";
+    position:absolute;
+    z-index: 0;
+    bottom: 26px;
+    right: 6px;
+    color: #fff;
+    -webkit-text-stroke: 0;
+}
+#page1-in p{
+  position: relative;
+    top: 100px;
+    font-size: 20px;
+    line-height: 35px;
+    font-weight: 100;
+}
+#page1-img{
+    top: 50px;
+    position: relative;
+    width: 49%;
+}
+#page1-img img{
+    width: 746px ;
+    height: 82vh;
+    border-radius: 20px;
+    object-fit: cover; 
+}
+@keyframes dropAndDisappear {
+  0% { transform: translateY(-50px); opacity: 0; } 
+  50% { transform: translateY(0); opacity: 1; }   
+  100% { transform: translateY(50px); opacity: 0; } 
+}
+#page1-img #arrow {
+  position: relative;
+  z-index: 10;
+  height: 200px;
+  width: 200px;
+  background-color: transparent;
+  border: 2px solid #95c11e;
+  position: absolute;
+  display: flex;
+  right: -7%;
+  bottom: -1%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all ease 0.5s;
+}
+#page1-img #arrow i {
+  font-size: 60px;
+  font-weight: 20;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  opacity: 1; 
+}
+#page1-img #arrow:hover {
+  scale: 0.5;
+  background-color: #95c11e;
+}
+#page1-img #arrow:hover i {
+  animation: dropAndDisappear 1s ease-in-out infinite;
+}
+
+
+
+
+/* Page2:*/
+#page2{
+    width: 100%;
+    height: 70vh;
+    background: #000;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    /* text-align: center;
+    gap: 50px; */
+}
+#page2-img{
+    left: 110px;
+    width: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+#page2-img #img1{
+    position: absolute;
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 20px;
+    z-index: 13;
+    top:150px ;
+    right: 260px;
+
+}
+#page2-img #img2{
+    position: absolute;
+    width: 340px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    z-index: 17;
+    top: 90px;
+    left: -5px;
+    /* box-shadow:0px  0px 5px 5px red; */
+    box-shadow: 0px 7px 20px 20px #96c11e1e; 
+}
+#page2-img #img3{
+    position: absolute;
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 20px;
+    z-index: 25;
+    bottom: 110px;
+    box-shadow: 0px 7px 20px 20px #96c11e1e; 
+}
+#page2-about{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+    position: relative;
+    top: -50px;
+    right:65px;
+    width: 50%;
+}
+#page2-about h1{
+    font-size: 40px;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding-bottom: 20px;
+    letter-spacing: 1px;
+}
+#page2-about p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 35px;
+}
+
+
+
+
+
+/* Page3:*/
+    #page3 {
+      width: 100%;
+      height: 60vh;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      position: relative;
+      /* z-index: 10; */
+    }
+    #page3 h1 {
+      position: relative;
+      top: -100px;
+      font-size: 45px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+    #page3-lineS {
+      top: -70px;
+      position: relative;
+      width: 80%;
+    }
+    #page3-lineS hr {
+      border: 1px solid #95C11E;
+    }
+    #page3-lineS p {
+      z-index: 10;
+      position: relative;
+      height: 70px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      font-size: 25px;
+      font-weight: bolder;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center; 
+    }
+    #page3-lineS p:hover{
+      color: #95C11E;
+    }
+    #page3-lineS #Questions {
+      position: relative;
+      left: 100px;
+      margin-right: 100px; 
+    }
+    .arrow-up {
+      position: relative;
+      z-index: 10;
+      height: 50px;
+      width: 60px;
+      display: block;
+      border: 2px solid #95C11E;
+      border-radius: 20px;
+      position: relative;
+      cursor: pointer;
+      transition: all 0.5s cubic-bezier(0.25, 1.7, 0.35, 1.5);
+      overflow: hidden;
+    }
+    #up1{
+        position: relative;
+        right: -700px;
+    }
+    #up2{
+        position: relative;
+        right: -500px;
+    }
+    .arrow-slide {
+      left: 0;
+      top: -100%;
+      width: 100%;
+      height: 100%;
+      background: #95C11E;
+      position: absolute;
+      display: block;
+      z-index: 0;
+    }
+    .left-arm {
+      position: absolute;
+      z-index: 1;
+      background-color: transparent;
+      top: 25px;
+      left: 10px;
+      width: 20px;
+      display: block;
+      transform: rotate(-45deg);
+    }
+    .left-arm:after {
+      content: "";
+      background-color: #95C11E;
+      width: 20px;
+      height: 1px;
+      display: block;
+      border-radius: 1px;
+      transition: all 0.4s cubic-bezier(0.25, 1.7, 0.35, 1.5);
+      transform-origin: right center;
+      z-index: -1;
+    }
+    .right-arm {
+      position: absolute;
+      z-index: 1;
+      background-color: transparent;
+      top: 25px;
+      left: 24px;
+      width: 20px;
+      display: block;
+      transform: rotate(45deg);
+      border-radius: 2px;
+    }
+    .right-arm:after {
+      content: "";
+      background-color: #95C11E;
+      width: 20px;
+      height: 1px;
+      display: block;
+      border-radius: 1px;
+      transition: all 0.4s cubic-bezier(0.25, 1.7, 0.35, 1.5);
+      transform-origin: left center;
+      z-index: -1;
+    }
+    /* Hover Effects */
+    .arrow-up:hover .left-arm:after {
+      transform: rotate(-20deg);
+    }
+    .arrow-up:hover .right-arm:after {
+      transform: rotate(20deg);
+    }
+    .arrow-up:hover .arrow-slide {
+      transition: all .5s ;
+      transform: translateY(300%);
+    }
+    /* Hidden Paragraph */
+    .answer {
+      display: none; /* Initially hide the answer */
+      font-size: 18px;
+      color: #fff;
+      margin-top: 10px;
+      margin-left: 130px;
+      margin-bottom: 40px;
+      font-weight: normal;
+      text-transform: none;
+    }
+
+
+
+
+/* Page4:*/    
+#page4 {
+        width: 100%;
+        height: 80vh;
+        background: black;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+}
+.slider-container {
+  top: -160px;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  z-index: 10;
+}
+    .slider {
+        display: flex;
+        transition: transform 0.7s ease;
+    }
+    .slide {
+        /* flex: 0 0 100%; */
+
+        position: relative;
+      flex: 0 0 auto;
+      width: 400px;      
+      height: 330px;    
+      margin-right: 20px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 20px;
+    }
+    .slide h4{
+      font-size: 24px;
+      position: absolute;
+    left: 30px;
+    z-index: 6;
+    bottom: 20px;
+    background: transparent;
+    }
+.slide img {
+  z-index: 10;
+  width: 98%;
+  height: 100%;
+  display: block;
+  border-radius: 20px;
+    }
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 98%;
+      border-radius: 20px;
+      height: 100%;
+      background-color: rgba(149, 193, 30, 0); 
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      color: #fff;
+      background-color: #95C11E;
+      transition: all ease 0.6s;
+      opacity: 0;
+      scale: 0.9;
+      z-index: 10;
+    }
+    .slide:hover .overlay {
+      opacity: 1;
+      scale: 1;
+    }
+.overlay h4{
+  position: relative;
+  top: 35px;
+  top: -20px;
+  padding-bottom: 0px;
+  font-weight: 900;
+  font-size: 25px;
+  right: -30px;
+  text-transform: uppercase;
+}
+.overlay p{
+  position: relative;
+  /* padding-top: 7px; */
+  font-weight: 100;
+  width: 80%;
+  font-size: 20px;
+  right: -28px;
+  color: #000;
+  line-height: 30px;
+}
+.overlay img{
+  position: relative;
+  top: -30px;
+  left:320px;
+  width: 50px;
+  height: 50px;
+    }
+    .dots-container {
+      top: -140px;
+      position: relative;
+      z-index: 10;
+        margin-top: 20px;
+        display: flex;
+        justify-content: center;
+    }
+    .dots {
+        display: flex;
+        gap: 15px;
+    }
+    .dot {
+      margin-top: 20px;
+      margin-right: 7px;
+        width: 10px;
+        height: 10px;
+        background: gray;
+        margin-top: 20px;
+        border-radius: 50%;
+        cursor: pointer;
+        align-items: center;
+        transition: all 0.3s ease;
+        position: relative;
+    }
+    .dot::before {
+      position: relative;
+      left:px;
+        content: "";
+        position: absolute;
+        top: -6px;
+        left: -5px;
+        width: 17px;
+        height: 17px;
+        border-radius: 50%;
+        border: 2px solid transparent;
+        transition: border-color 0.3s ease, transform 0.3s ease;
+    }
+.dot.active {
+  background: #95C11E;
+  transform: scale(1.4);
+}
+.dot.active::before {
+  border-color: #95C11E;
+  transform: scale(1.2);
+}
+
+
+
+
+/* Page5:*/
+#page5{
+  background: #000;
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+#page5-text{
+  top: -100px;
+  height: 80%;
+  position: absolute;
+  z-index: 25;
+  background-color: #9dca1f;
+  width: 57%;
+  border-radius: 20px;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0px 7px 20px 20px #96c11e2d; 
+}
+#page5-text h1{
+  color: #000;
+  margin-top: 50px;
+  margin-bottom: 25px;
+  font-weight: 900;
+}
+#page5-text p{
+  align-items: center;
+  /* left: -1000px; */
+  font-weight: 100;
+  width: 63%;
+  padding-bottom: 20px;
+  line-height: 35px;
+  color: #000;
+  font-size: 19px;
+}
+#page5 img{
+  position: relative;
+  z-index: 30;
+  width: 170px;
+  object-fit: cover;
+  height: 170px;
+  border-radius: 7px;
+  top: -140px;
+}
+#page5 .img1{
+  left: -340px;
+  box-shadow: 0px 7px 20px 20px #96c11e1e; 
+}
+#page5 .img2{
+  right: -340px;
+  box-shadow: 0px 7px 20px 20px #96c11e1e; 
+}
+#page5-text #para1{
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+
+
+
+/* Page6:*/
+#page6 {
+  height: 30vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 70px;
+  position: relative;
+}
+#elem {
+    height: 70%;
+    width: 26%;
+    overflow: hidden;
+    border-radius: 20px;
+    position: relative;
+}
+#elem h2 {
+    height: 100%;
+    width: 100%;
+    background-color: #95c11e; 
+    display: flex;
+    object-fit: cover;
+    color: #000;
+    font-weight: 800;
+    align-items: center;
+    justify-content: center;
+    transition: all ease 0.5s;
+    font-size: 35px;
+    position: absolute;
+    z-index: 10;
+}
+#elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: all ease 0.5s;
+    scale: 1.1;
+}
+#elem:hover h2 {
+    color: #fff;
+    background-color: transparent;
+}
+#elem:hover img {
+    scale: 1;
+}
+#page6 h1{
+    position: absolute;
+    z-index: 10;
+    font-size: 80px;
+    font-weight: 900;
+    top: -23%;
+    -webkit-text-stroke: 1px #fff;
+    color: #000;
+}
+#page6 h1:hover{
+    -webkit-text-stroke: 1px #95C11E;
+}
+
+
+
+
+
+/* Footer:*/
+#footer{
+    height: 40vh;
+    width: 100%;
+    background: linear-gradient(to left bottom, #119f3a 0%, #a3d421 80%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 120px;
+    padding: 0 100px;
+    font-family: "PT Serif", serif;
+}
+#footer #main1{
+  font-size: 22px;
+  font-weight: bolder;
+  color: white;
+  margin-bottom: 5px;
+}
+#footer > img{
+    position: absolute;
+    left: 0;
+    height: 100%;
+    z-index: 0;
+}
+#f1 img{
+    height: 90px;
+    transition: all ease 0.4s;
+}
+#f1 img:hover{
+    transform: scale(0.9);
+
+}
+#f1 .fa {
+    padding: 0;
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 30px;
+    width: 30px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.5s;
+}
+#f1 .fa:hover {
+    opacity: 0.7;
+    color: #fff;
+}
+.fa-facebook {
+    color: #000;
+}
+.fa-instagram{
+    color: #000;
+}
+#f1,
+#f2,
+#f3,
+#f4{
+    width: fit-content;
+    position: relative;
+    z-index: 99;
+}
+#f2 h3{
+    font-size: 22px;
+    font-weight: bolder;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 900;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+#f2 h3:hover{
+    color: #fff;
+}
+#f3 h3{
+  font-size: 22px;
+  font-weight: bolder;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #000;
+  font-weight: 800;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+#f3 h3:hover{
+    color: #fff;
+}
+#f4 p{
+    font-size: 1vw;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 600;
+    line-height: 3px;
+    margin-bottom: 0px;
+    bottom: 0;
+    cursor: pointer;
+}
+#f4 h4{
+  margin-top: 7px;
+  font-size: 20px;
+  color: #000;
+  cursor: pointer;
+  font-weight: 800;
+  transition: all 0.5s;
+}
+#f4 h4:hover{
+    color: #fff;
+}
+#f5 {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 300;
+    position: absolute;
+    padding: 20px;
+    bottom: 10px;
+    left: 37%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    color: #000;
+    justify-content: center;
+    gap: 10px; 
+    cursor: pointer;
+}
+#f5 p, #f5 a {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+#f5 a:hover {
+    text-decoration: underline;
+}
+#footer a{
+  text-decoration: none;
+}
+#Revisit {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #95C11E;
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    /* z-index: 9999; */
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+    <!-- Nav: -->
+    <div id="nav">
+        <a href="indax.html"><img width="98" height="74" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/logo-white.svg" class="attachment-full size-full" alt="SFG Logo" decoding="async" loading="eager"></a>
+        <a href="Toptracer Range.html"><h4 id="main">Toptracer Range</h4></a>
+        <a href="Golf lessons.html"><h4>Golf Lessons</h4></a>
+        <a href="Adventure Golf.html"><h4>Adventure Golf</h4></a>
+        <a href="Café.html"><h4>Café</h4></a>
+        <a href="Events.html"><h4>Events</h4></a>
+
+        <div id="div-btn">
+            <a href="https://bookings.sidcupfamilygolf.com/book"><button id="btn">BOOK RANGE</button></a>
+            <a href="https://www.mrmulligan.com/venues/sidcup"><button id="btn">BOOK GOLF</button></a>
+        </div>
+    </div>
+
+    
+
+    <!-- Curser: -->
+    <div id="curser"></div>
+    <div id="curser-blur"></div>
+
+
+
+    <!-- Main: -->
+    <div id="main">
+
+
+        <!-- Page1: -->
+        <div id="page1">
+            <div id="page1-in">
+                <h4>A Whole New Range Experience</h4>
+                <h1>Toptracer Range</h1>
+                <p>Looking for somewhere to enjoy quality time with friends and family or simply have some “me” time. Our floodlit 46-bay multi-tier range features market leading technology in Toptracer that everyone can enjoy. Open until late all week, nothing quite beats a chilled evening session on the range with food and drinks delivered straight to your bay.</p>
+            </div>
+
+            <div id="page1-img">
+                <img width="555" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-toptracer.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+                <div id="arrow">
+                    <i class="ri-arrow-down-line"></i>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <!-- Page2: -->
+        <div id="page2">
+            <div id="page2-img">
+                <img id="img1" decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-square.svg" alt="Dots Decoration" width="190" height="190">
+
+                <img id="img2" loading="lazy" width="100" height="5" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/toptracer-about-1-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+
+                <img id="img3" loading="lazy" width="682" height="1024" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/toptracer-about-2-682x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+            </div>
+
+            <div id="page2-about">
+                <h1>About Toptracer</h1>
+                <p>Toptracer shows the flight path of golf balls with valuable shot data, as well as offering in-app games and practice modes. The technology redefines the driving range experience – from a functional training session to an exciting social experience for all ages and abilities. Toptracer also allows you to play the world’s most iconic courses at Pebble Beach, Torrey Pines, Royal St. George’s and St Andrews</p>
+            </div>
+        </div>
+
+
+
+
+
+ 
+         <!-- Page3: -->
+         <div id="page3">
+                <h1>Frequently Asked Questions</h1>
+                <div id="page3-lineS">
+                  <hr>
+                  <p>01
+                    <span id="Questions">Can I rent clubs?</span>
+                    <a class="arrow-up" id="up1">
+                      <span class="left-arm"></span>
+                      <span class="right-arm"></span>
+                      <span class="arrow-slide"></span>
+                    </a>
+                  </p>
+                  <div class="answer" id="answer1">We love the idea of helping grow the wonderful game, and as such, we do offer club hire if you don’t have your own. 🏌️‍♂️</div>
+                  <hr>
+                  <p>02
+                    <span id="Questions">Can I use the short game area?</span>
+                    <a class="arrow-up" id="up2">
+                      <span class="left-arm"></span>
+                      <span class="right-arm"></span>
+                      <span class="arrow-slide"></span>
+                    </a>
+                  </p>
+                  <div class="answer" id="answer2">Yes, our short game area is available for practice. Feel free to use it anytime! 🏌️‍♀️</div>
+                  <hr>
+                </div>
+            </div>
+
+
+
+
+
+            <!-- Page4: -->
+            <div id="page4">
+              <div class="slider-container">
+                  <div class="slider" id="slider">
+                      <div class="slide">
+                        <h4>Warm up</h4>
+                        <img loading="lazy" width="800" height="450" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/tt-nearest-pin.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+                        <div class="overlay">
+                              <img decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/logo-toptracer.svg" alt="Toptracer Logo" width="45" height="43">                  
+                              <h4>Warm up</h4>
+                             <p>"Analyse multiple data points including ball speed, launch angle & distance. This is a popular way for players to start their practice session."</p>
+                        </div>
+                      </div>
+          
+                      <div class="slide">
+                        <h4>Longest drive</h4>
+                        <img loading="lazy" width="1024" height="576" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/tt-longest-drive-1024x576.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+                        <div class="overlay">
+                              <img decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/logo-toptracer.svg" alt="Toptracer Logo" width="45" height="43">                  
+                              <h4>Longest drive</h4>
+                              <p>"Tee it high and let it fly in the game mode which is all about distance! Settle that age old debate once and for all…"</p>
+                        </div>
+                      </div>
+          
+                      <div class="slide">
+                        <h4>Nearest The Pin</h4>
+                        <img loading="lazy" width="800" height="450" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/tt-nearest-pin.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+                        <div class="overlay">
+                              <img decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/logo-toptracer.svg" alt="Toptracer Logo" width="45" height="43">                 
+                              <h4>Nearest The Pin</h4>
+                              <p>"Feeling dialled in? Put it to the test…Try and hit the ball as close as you can to the pin to win!"</p>
+                        </div>
+                      </div>
+          
+                      <div class="slide">
+                        <h4>My Practice</h4>
+                        <img loading="lazy" width="1024" height="576" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/tt-points-game-1024x576.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+                        <div class="overlay">
+                              <img decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/logo-toptracer.svg" alt="Toptracer Logo" width="45" height="43">    
+                              <h4>My Practice</h4>
+                              <p>"Stores shot data over time allowing you to learn more about your golf game and specific characteristics of each club in your bag."</p>
+                        </div>
+                      </div>
+          
+                      <div class="slide">
+                        <h4>Virtual Golf</h4>
+                        <img loading="lazy" width="1024" height="576" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/tt-virtual-golf-1024x576.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+                        <div class="overlay">
+                              <img decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/logo-toptracer.svg" alt="Toptracer Logo" width="45" height="43">    
+                              <h4>Virtual Golf</h4>
+                              <p>"Play the world’s most iconic courses including Pebble Beach, St Andrews, Torrey Pines and Royal St George’s, play solo or against mates."</p>
+                        </div>
+                      </div>
+          
+                      <div class="slide">
+                        <h4>Approach Challenge</h4>
+                        <img loading="lazy" width="1024" height="576" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/tt-points-game-1024x576.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+                        <div class="overlay">
+                              <img decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/logo-toptracer.svg" alt="Toptracer Logo" width="45" height="43">                
+                              <h4>Approach Challenge</h4>
+                              <p>"Take aim at the pin in a mode that targets your approach game. Hit consistently close approach shots to lead you to victory."</p>
+                        </div>
+                      </div>
+                  </div>
+                </div>
+              <div class="dots-container">
+                  <div class="dots"></div>
+              </div>
+        </div>
+
+
+ 
+
+        <!-- Page5: -->
+        <div id="page5">
+            <div id="page5-text">
+              <h1>Parties and Large Groups</h1>
+              <div id="para1">
+                <p>Hosting a birthday party, corporate event or a large social event? Look no further! Whether you are a golfer or never hit a ball in your life, everyone can play on our Toptracer range.</p>
+              <p>SFG is the perfect place to have some fun with colleagues, friends and family. Our high-tech driving range offers delicious food & drinks straight to your bay whilst you get competitive!</p>
+            </div>
+            </div>
+            <img class="img1" loading="lazy" width="300" height="200" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/toptracer-groups-1-300x200.jpg?strip=all&lossy=1&sharp=1&ssl=1" >
+            <img class="img2" loading="lazy" width="300" height="200" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/toptracer-groups-2-300x200.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+        </div>
+
+
+
+
+
+        <!-- Page6: -->
+        <div id="page6">
+            <h1>EXPLOPRE WHAR ELSE WE DO</h1>
+            <div id="elem">
+                <h2>CAFE</h2>
+                <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-toptracer-1024x683.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+            </div>
+
+            <div id="elem">
+                <h2>GOLF LESSONS</h2>
+                <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-lessons-1024x683.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+            </div>
+
+            <div id="elem">
+                <h2>ADVENTURE GOLF</h2>
+                <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-ag-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+            </div>
+      </div>
+
+
+
+      <!-- Footer: -->
+      <div id="footer">
+          <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-footer.svg"alt=""/>
+
+          <div id="f1">
+            <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/logo-white.svg"alt=""/> <br>
+            <a href="#" class="fa fa-facebook"></a>
+            <a href="#" class="fa fa-instagram"></a>
+          </div>
+
+          <div id="f2">
+            <a href="Toptracer Range.html"><h3 id="main1">Toptracer Range</h3></a>
+            <a href="Adventure Golf.html"><h3>Crazy Golf</h3></a>
+            <a href="Café.html"><h3>Café</h3></a>
+          </div>
+
+          <div id="f3">
+            <a href="Events.html"><h3>EVENTS</h3></a>
+            <a href="Golf lessons.html"><h3>GOLF LESSONS</h3></a>
+            <a href="#"><h3>CONTACT US</h3></a>
+        </div>
+
+          <div id="f4">
+              <p>A20, SIDCUP BYPASS</p> <br/>
+              <p>CHISLEHURST </p> <br/>
+              <p>KENT </p> <br/>
+              <p>BR7 6RP </p> <br/>
+              <p>TEL: 0208 309 0181 </p>
+              <a href="https://www.google.co.uk/maps/place/Sidcup+Family+Golf/@51.4315106,0.0771001,15z/data=!4m6!3m5!1s0x47d8abfd060438a7:0x1d7137d3e754b75a!8m2!3d51.4315106!4d0.0771001!16s%2Fg%2F1trqggsk?entry=ttu&g_ep=EgoyMDI1MDIxMi4wIKXMDSoASAFQAw%3D%3D"><h4>GET DIRECTIONS</h4></a>
+          </div>
+
+          <div id="f5"> 
+              <p>Copyright © 2023 Adventure Leisure Ltd. All rights reserved.</p>
+              <a href="#">Privacy Policy</a>&#124; 
+              <a href="#">Terms And Conditions</a>&#124; 
+              <a href="#">Gender Pay Gap</a>
+          </div>
+      </div>
+
+      <img id="Revisit" width="50" src="https://cdn-cookieyes.com/assets/images/revisit.svg" alt="Revisit consent button">
+            
+    </div>
+
+
+
+
+    <!-- Links of js: -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+
+
+<script>
+// Nav:      
+gsap.to("#nav", {
+    backgroundColor: "#000",
+    duration: 0.5,
+    height: "110px",
+    scrollTrigger: {
+      trigger: "#nav",
+      scroller: "body",
+      // markers:true,
+      start: "top -10%",
+      end: "top -11%",
+      scrub: 1,
+    },
+});
+ 
+
+
+
+
+// Main:
+gsap.to("#main", {
+    backgroundColor: "#000",
+    scrollTrigger: {
+      trigger: "#main",
+      scroller: "body",
+      // markers: true,
+      start: "top -25%",
+      end: "top -70%",
+      scrub: 2,
+    },
+});
+
+
+
+
+
+//Curser:
+var curser = document.querySelector('#curser')
+document.addEventListener('mousemove',function(dets){
+    curser.style.left = dets.x+30 + 'px';
+    curser.style.top = dets.y + 'px';
+});
+var curserBlur = document.querySelector('#curser-blur')
+document.addEventListener('mousemove',function(dets){
+    curserBlur.style.left = dets.x -200 + 'px';
+    curserBlur.style.top = dets.y -200 + 'px';
+});
+
+
+
+
+
+// Cricle Button:
+var h4 = document.querySelectorAll('#nav h4 ,img ,button');
+h4.forEach(function(elem){
+  elem.addEventListener('mouseenter',function(){
+    curser.style.scale = 3;
+    curser.style.border = '1px solid #fff';
+    curser.style.borderRadius = '50%';
+    curser.style.background = 'transparent';
+  })
+});
+var h4 = document.querySelectorAll('#nav h4 ,img ,button');
+h4.forEach(function(elem){
+  elem.addEventListener('mouseleave',function(){
+    curser.style.scale = 1;
+    curser.style.border = '0px solid #95c11e';
+    curser.style.borderRadius = '50%';
+    curser.style.background = '#95c11e';
+    curser.transition =" all linear 0.0s";
+  })
+});
+
+
+
+
+// Page2:
+gsap.from("#page2-about", {
+  y: 90,
+  opacity: 0,
+  duration: 1,
+  scrollTrigger: {
+    trigger: "#page2-about",
+    scroller: "body",
+    // markers:true,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  },
+});
+gsap.from("#page2-img", {
+  scale: 0.8,
+  duration: 1,
+  // stagger: 0.1,
+  scrollTrigger: {
+    trigger: "#page2-img",
+    scroller: "body",
+    // markers:false,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  }
+});
+
+
+
+
+// Page3:
+function toggleAnswer(buttonId, answerId) {
+      const button = document.getElementById(buttonId);
+      const answer = document.getElementById(answerId);
+
+      button.addEventListener('click', function() {
+        // Toggle the visibility of the answer
+        if (answer.style.display === 'block') {
+          answer.style.display = 'none'; // Hide answer
+        } else {
+          answer.style.display = 'block'; // Show answer
+        }
+      });
+    }
+    // Attach event listeners to buttons
+    toggleAnswer('up1', 'answer1');
+    toggleAnswer('up2', 'answer2');
+
+
+
+
+
+// Page4:   
+const slider = document.getElementById('slider');
+const slides = document.querySelectorAll('.slide');
+const dotsContainer = document.querySelector('.dots');
+let currentIndex = 0;
+let interval;
+// Generate dots dynamically
+slides.forEach((_, index) => {
+    const dot = document.createElement('div');
+    dot.classList.add('dot');
+    if (index === 0) dot.classList.add('active');
+    dot.addEventListener('click', () => {
+        clearInterval(interval); // Pause auto slide on manual click
+        moveToSlide(index);
+        startAutoSlide(); // Restart auto slide
+    });
+    dotsContainer.appendChild(dot);
+});
+function moveToSlide(index) {
+    document.querySelector('.dot.active').classList.remove('active');
+    dotsContainer.children[index].classList.add('active');
+    slider.style.transform = `translateX(-${index * (slides[0].offsetWidth + 20)}px)`; // Consider margin
+    currentIndex = index;
+}
+function autoSlide() {
+    currentIndex = (currentIndex + 1) % slides.length;
+    moveToSlide(currentIndex);
+}
+function startAutoSlide() {
+    interval = setInterval(autoSlide, 4000);
+}
+startAutoSlide();
+
+
+
+
+
+
+
+// Page5:
+gsap.from("#page5 img", {
+  scale: 0.8,
+  duration: 1,
+  // stagger: 0.1,
+  scrollTrigger: {
+    trigger: "#page5",
+    scroller: "body",
+    // markers:false,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  }
+});
+
+
+
+
+// Page6:
+gsap.from("#page6 h1", {
+  y: 50,
+  scrollTrigger: {
+  trigger: "#page6 h1",
+  scroller: "body",
+  // markers:true,
+  start: "top 75%",
+  end: "top 70%",
+  scrub: 3,
+  },
+});
+
+
+</script>
+   
+
+</body>
+</html>

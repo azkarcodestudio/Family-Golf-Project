@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café. SidCup Family Golf</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link
+    rel="shortcut icon"
+    href="https://sidcupfamilygolf.com/wp-content/themes/puttosaurus/favicons/favicon-32x32.png"
+    type="image/x-icon"/>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    </style>
+
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-style: italic; */
+    font-family: "PT Serif", serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    color: #fff;
+}
+
+
+
+/* Nav:*/
+#nav{
+    display: flex;
+    /* background:black; */
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    height: 130px;
+    width: 100%;
+    padding: 0 90px;
+    position: fixed;
+    z-index: 99;
+}
+#nav a{
+    text-decoration: none;
+}
+#nav img{
+    width: 90px;
+    height: 100px;
+    transition: all ease 0.4s;
+}
+#nav img:hover{
+    transform: scale(0.9);
+
+}
+#nav h4{
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.5s;
+    /* background: none; */
+}
+#nav #main{
+    background-color: transparent;
+    color: #95C11E;
+}
+#nav h4:hover{
+    color: #93c016;
+}
+
+#nav #div-btn{
+    margin-left: 30px;
+    gap: 40px;
+}
+#div-btn #btn{
+    width: 160px;
+    height:50px;
+    color: white;
+    background: black;
+    border: 2px solid #95C11E;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 4px;
+    transition: all ease 0.5s;
+    /* transform: translateY(30%); */
+}
+#div-btn #btn:hover{
+    background-color: #95C11E;
+    color:black; 
+    /* transform: translateY(0%); */
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+/* Curser:*/
+#curser{
+    background: #95C11E;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 99;
+    transition: all linear 0.2s;
+}
+#curser-blur{
+    background: #96c11e36;
+    width: 400px;
+    height: 400px;
+    filter: blur(50px);
+    border-radius: 50%;
+    position: fixed;
+    z-index: 9;
+    transition: all linear 0.6s;
+}
+
+
+
+
+/* Main:*/
+#main{
+    background: rgba(0,0,0,0.37);
+    position: relative;
+}
+
+
+
+
+
+/* Page1:*/
+#page1{
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* z-index: 9; */
+}
+#page1-in{
+    width: 35%;
+    height: 100%;
+    position:relative;
+    display: flex;
+    left: 70px;
+    justify-content: center;
+    flex-direction: column;
+    /* align-items: center; */
+    padding: 20px;
+}
+#page1-in h4{
+    position: relative;
+    top: 100px;
+    font-size: 20px;
+    color: #95C11E;
+    line-height: 44px;
+    text-transform: uppercase;
+}
+#page1-in h1{
+    top: 100px;
+    font-size: 80px;
+    padding-bottom: 30px;
+    padding-top: 5px;
+    line-height: 70px;
+    font-weight: 900;
+    text-transform: uppercase;
+    position:relative;
+    color: black;
+    cursor: pointer;
+    -webkit-text-stroke: 2px #95C11E;
+}
+#page1-in h1::before {
+    font-size: 80px;
+  content: "Café";
+    position:absolute;
+    z-index: 0;
+    bottom: 25px;
+    left: 2px;
+    color: #fff;
+    -webkit-text-stroke: 0;
+}
+#page1-in p{
+    position: relative;
+    top: 100px;
+    font-size: 20px;
+    line-height: 35px;
+    font-weight: 100;
+    padding-bottom: 30px;
+}
+#page1-in #PB{
+    position: relative;
+    font-size: 15px;
+    border: 1px solid #93c016;
+    width: 67%;
+    padding: 10px;
+    padding-top: 30px;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px 15px #96c11e18; 
+}
+#PB span{
+    position: relative;
+    font-size: 18px;
+    padding-right:8px ;
+    color: #93c016;
+    font-weight: 500;
+}
+#page1-img{
+    top: 50px;
+    position: relative;
+    width: 49%;
+}
+#page1-img img{
+    width: 747px ;
+    height: 82vh;
+    border-radius: 20px;
+    object-fit: cover; 
+}
+@keyframes dropAndDisappear {
+  0% { transform: translateY(-50px); opacity: 0; } 
+  50% { transform: translateY(0); opacity: 1; }   
+  100% { transform: translateY(50px); opacity: 0; } 
+}
+#page1-img #arrow {
+  position: relative;
+  z-index: 10;
+  height: 200px;
+  width: 200px;
+  background-color: transparent;
+  border: 2px solid #95c11e;
+  position: absolute;
+  display: flex;
+  right: -7%;
+  bottom: -1%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all ease 0.5s;
+}
+#page1-img #arrow i {
+  font-size: 60px;
+  font-weight: 20;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  opacity: 1; 
+}
+#page1-img #arrow:hover {
+  scale: 0.5;
+  background-color: #95c11e;
+}
+#page1-img #arrow:hover i {
+  animation: dropAndDisappear 1s ease-in-out infinite;
+}
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+        box-shadow: 0px 5px 5px 5px #96c11e18;
+    }
+    50% {
+        transform: translateY(-17px);
+        box-shadow: 0px 0px 5px 5px #93c01680;
+    }
+}
+
+#page1-in #PB {
+    position: relative;
+    font-size: 15px;
+    border: 1px solid #93c016;
+    width: 67%;
+    padding: 10px;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0px 5px 5px 5px #96c11e18;
+    animation: bounce 1.5s infinite ease-in-out;
+}
+
+
+
+
+
+
+
+/* Page2:*/
+#page2{
+    width: 100%;
+    height: 120vh;
+    background: #000;
+    position: relative;
+}
+#page2 .page-container{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    flex-direction: column;  
+    z-index: 10;
+}
+.page-container h2{
+    position: relative;
+    color: #fff;
+    font-size: 45px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.h5-heading{
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin-top: 10px;
+    font-size: 27px;
+    font-weight: 900;
+    text-transform: uppercase;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 160px;
+    z-index: 10;
+}
+.box{
+    /* margin-top: 20px; */
+    overflow: hidden;
+    width:85%;
+    height: 58%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background: #a4d41e;
+    border-radius: 20px;
+    box-shadow: 0px 7px 20px 20px #96c11e1e; 
+}
+
+#box1 .box1-in{
+  width: 28%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  color: #000;
+  left: -60px;
+  top: -80px;
+}
+.box1-in hr{
+  border: 0.2px solid white;
+  margin-bottom: 10px;
+  margin-top: 7px;
+}
+.box1-in h4{
+  font-size: 29px;
+  font-weight: 900;
+  text-transform: uppercase;
+  line-height: 58px;
+}
+.box1-in h6{
+  font-size: 16px;
+  font-weight: 100;
+  line-height: 34px;
+}
+.box1-in p{
+  margin-top: 10px;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 510;
+  white-space: 1.6px;
+  /* line-height: 40px; */
+  letter-spacing: 0.2px;
+}
+.box1-in span{
+  position: relative;
+  display: flex;
+  justify-content: end;
+  top: -18px;
+  font-weight: 100;
+}
+#box1 #img1{
+  position: relative;
+  width: 61%;
+  height: 83%;
+  margin-right: -70px;
+  border-radius: 10px;
+  margin-top: 22px;
+  object-fit: cover;
+}
+
+.box2-in{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box2-in .box2-box {
+  width: 30%;
+  height: 80%;
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  color: #000;
+  padding: 0 20px;
+}
+.box2-box #img2{
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.box2-box hr{
+  border: 0.2px solid white;
+  margin-bottom: 10px;
+  margin-top: 7px;
+}
+.box2-box h4{
+  font-size: 25px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+.box2-box p{
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 510;
+  white-space: 1.6px;
+  letter-spacing: 0.2px;
+}
+.box2-box span{
+  position: relative;
+  display: flex;
+  justify-content: end;
+  top: -18px;
+  font-weight: 100;
+}
+.box2-box h6{
+  font-size: 16px;
+  font-weight: 100;
+  /* line-height: 34px; */
+}
+
+#box2-box2{
+  position: relative;
+  top: -40px;
+  width: 33%;
+}
+#box2-box2 h4{
+  position: relative;
+  top: 12px;
+}
+#box2-box2 p{
+  position: relative;
+  top: -12px;
+}
+#box2-box1{
+  position: relative;
+  top: -20px;
+  left: -20px;
+}
+#box2-box3{
+  position: relative;
+  top: -20px;
+  right: -20px;
+}
+
+#box3 .box3-in{
+  width: 28%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  color: #000;
+  left: -60px;
+}
+.box3-in hr{
+  border: 0.2px solid white;
+  margin-bottom: 10px;
+  margin-top: 7px;
+}
+.box3-in h4{
+  font-size: 29px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+.box3-in p{
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 510;
+  white-space: 1.6px;
+  letter-spacing: 0.2px;
+}
+.box3-in span{
+  position: relative;
+  display: flex;
+  justify-content: end;
+  top: -18px;
+  font-weight: 100;
+}
+#box3 #img3{
+  position: relative;
+  width: 61%;
+  height: 83%;
+  margin-right: -70px;
+  border-radius: 10px;
+  margin-top: 22px;
+  object-fit: cover;
+}
+
+.box4-in{
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.box4-in .box4-box {
+  width: 30%;
+  height: 80%;
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  color: #000;
+  padding: 0 20px;
+}
+#box4-box3 #img4{
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+.box4-box hr{
+  border: 0.2px solid white;
+  margin-bottom: 10px;
+  margin-top: 7px;
+}
+.box4-box h4{
+  font-size: 25px;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+.box4-box p{
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: 510;
+  white-space: 1.6px;
+  letter-spacing: 0.2px;
+}
+.box4-box span{
+  position: relative;
+  display: flex;
+  justify-content: end;
+  top: -18px;
+  font-weight: 100;
+}
+.box4-box h6{
+  font-size: 16px;
+  font-weight: 100;
+  /* line-height: 34px; */
+}
+#box4-box1{
+  position: relative;
+  top: -40px;
+  left: -20px;
+}
+#box4-box1 h4{
+  position: relative;
+  top: 12px;
+}
+#box4-box1 p{
+  position: relative;
+  top: -12px;
+}
+#box4-box2{
+  position: relative;
+  top: -20px;
+  width: 33%;
+}
+#box4-box3{
+  position: relative;
+  top: -20px;
+  right: -20px;
+}
+
+.h5-heading h5 {
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 8px;
+  transition: all 0.3s ease;
+}
+.h5-heading h5.active {
+  color: #95C11E;
+  transform: scale(1.1);
+}
+.h5-heading h5::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background-color: #95C11E;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  transition: width 0.6s ease;
+}
+.h5-heading h5.active::after {
+  width: 100%;
+}
+#box2 {
+  display: none;
+  animation: fadeInScale 0.7s ease forwards;
+}
+#box3 {
+  display: none;
+  animation: fadeInScale 0.7s ease forwards;
+}
+#box4{
+  display: none;
+  animation: fadeInScale 0.7s ease forwards;
+}
+#box1 {
+  animation: fadeInScale 0.7s ease forwards;
+}
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+#page2 #btn{
+    width: 320px;
+    height:50px;
+    color: white;
+    background: black;
+    border: 2px solid #95C11E;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 4px;
+    font-size: 16px;
+    margin-top: 40px;
+    letter-spacing: 0.7px;
+    white-space: 1px;
+    transition: all ease 0.5s;
+    /* transform: translateY(30%); */
+}
+#page2 #btn:hover{
+    background-color: #95C11E;
+    color:black; 
+    /* transform: translateY(0%); */
+    transform: scale(1.1);
+}
+
+
+
+
+
+
+/* Page3:*/
+#page3{
+    width: 100%;
+    height: 80vh;
+    background: #000;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    /* text-align: center;
+    gap: 50px; */
+}
+#page3-img{
+    left: 80px;
+    width: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: -60px;
+
+}
+#page3-img #img1{
+    position: absolute;
+    width: 130px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 20px;
+    z-index: 13;
+    top:170px ;
+    right: 260px;
+
+}
+#page3-img #img2{
+    position: absolute;
+    width: 340px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 20px;
+    z-index: 17;
+    top: 90px;
+    left: -5px;
+    /* box-shadow:0px  0px 5px 5px red; */
+    box-shadow: 0px 7px 20px 20px #96c11e1e; 
+}
+#page3-img #img3{
+    position: absolute;
+    width: 250px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 20px;
+    z-index: 25;
+    bottom: 110px;
+    box-shadow: 0px 7px 20px 20px #96c11e1e; 
+}
+#page3-about{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    flex-direction: column;
+    position: relative;
+    top: -70px;
+    right:65px;
+    width: 50%;
+}
+#page3-about h1{
+    font-size: 40px;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding-bottom: 25px;
+    letter-spacing: 1px;
+}
+#page3-about p{
+    width: 95%;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 30px;
+    margin-bottom: 30px;
+    letter-spacing: 0.6px;
+    white-space: 1px;
+}
+
+
+
+
+
+/* Page4: */
+#page4{
+  height: 40vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 70px;
+  position: relative;
+  background-color: #000;
+}
+#elem {
+    height: 60%;
+    width: 26%;
+    overflow: hidden;
+    border-radius: 20px;
+    position: relative;
+}
+#elem h2 {
+    height: 100%;
+    /* top: -10px; */
+    width: 100%;
+    background-color: #95c11e; 
+    display: flex;
+    object-fit: cover;
+    border-radius: 20px;
+    color: #000;
+    font-weight: 800;
+    align-items: center;
+    justify-content: center;
+    transition: all ease 0.5s;
+    font-size: 35px;
+    position: absolute;
+    z-index: 15;
+}
+#elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: all ease 0.5s;
+    scale: 1.1;
+    position: relative;
+    z-index: 14;
+}
+#elem:hover h2 {
+    color: #fff;
+    background-color: transparent;
+}
+#elem:hover img {
+    scale: 1;
+}
+#page4 h1{
+    position: absolute;
+    z-index: 10;
+    font-size: 80px;
+    font-weight: 900;
+    top: -10%;
+    -webkit-text-stroke: 1px #fff;
+    color: #000;
+    z-index: 10;
+}
+#page4 h1:hover{
+    -webkit-text-stroke: 1px #95C11E;
+}
+
+
+
+
+/* Footer: */
+#footer{
+    height: 40vh;
+    width: 100%;
+    background: linear-gradient(to left bottom, #119f3a 0%, #a3d421 80%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 120px;
+    padding: 0 100px;
+    font-family: "PT Serif", serif;
+}
+#footer #main1{
+  font-size: 22px;
+  font-weight: bolder;
+  color: white;
+  margin-bottom: 5px;
+}
+#footer > img{
+    position: absolute;
+    left: 0;
+    height: 100%;
+    z-index: 0;
+}
+#f1 img{
+    height: 90px;
+    transition: all ease 0.4s;
+}
+#f1 img:hover{
+    transform: scale(0.9);
+
+}
+#f1 .fa {
+    padding: 0;
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 30px;
+    width: 30px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.5s;
+}
+#f1 .fa:hover {
+    opacity: 0.7;
+    color: #fff;
+}
+.fa-facebook {
+    color: #000;
+}
+.fa-instagram{
+    color: #000;
+}
+#f1,
+#f2,
+#f3,
+#f4{
+    width: fit-content;
+    position: relative;
+    z-index: 99;
+}
+#f2 h3{
+    font-size: 22px;
+    font-weight: bolder;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 900;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+#f2 h3:hover{
+    color: #fff;
+}
+#f3 h3{
+  font-size: 22px;
+  font-weight: bolder;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #000;
+  font-weight: 800;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+#f3 h3:hover{
+    color: #fff;
+}
+#f4 p{
+    font-size: 1vw;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 600;
+    line-height: 3px;
+    margin-bottom: 0px;
+    bottom: 0;
+    cursor: pointer;
+}
+#f4 h4{
+  margin-top: 7px;
+  font-size: 20px;
+  color: #000;
+  cursor: pointer;
+  font-weight: 800;
+  transition: all 0.5s;
+}
+#f4 h4:hover{
+    color: #fff;
+}
+#f5 {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 300;
+    position: absolute;
+    padding: 20px;
+    bottom: 10px;
+    left: 37%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    color: #000;
+    justify-content: center;
+    gap: 10px; 
+    cursor: pointer;
+}
+#f5 p, #f5 a {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#f5 a:hover {
+    text-decoration: underline;
+}
+#footer a{
+  text-decoration: none;
+}
+#Revisit {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #95C11E;
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    /* z-index: 9999; */
+    cursor: pointer;
+}
+
+
+
+
+</style>
+</head>
+<body>
+    
+    <!-- Nav: -->
+    <div id="nav">
+        <a href="indax.html"><img width="98" height="74" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/logo-white.svg" class="attachment-full size-full" alt="SFG Logo" decoding="async" loading="eager"></a>
+        <a href="Toptracer Range.html"><h4>Toptracer Range</h4></a>
+        <a href="Golf lessons.html"><h4>Golf Lessons</h4></a>
+        <a href="Adventure Golf.html"><h4>Adventure Golf</h4></a>
+        <a href="Café.html"><h4 id="main">Café</h4></a>
+        <a href="Events.html"><h4>Events</h4></a>
+
+        <div id="div-btn">
+            <a href="https://bookings.sidcupfamilygolf.com/book"><button id="btn">BOOK RANGE</button></a>
+            <a href="https://www.mrmulligan.com/venues/sidcup"><button id="btn">BOOK GOLF</button></a>
+        </div>
+    </div>
+
+
+
+    <!-- Curser: -->
+    <div id="curser"></div>
+    <div id="curser-blur"></div>
+
+
+
+    <div id="main">
+
+
+        <!-- Page1: -->
+        <div id="page1">
+            <div id="page1-in">
+                <h4>Mr Mulligans</h4>
+                <h1>Café</h1>
+                <p>Situated between the driving range and Mr Mulligans Dino Golf, this wonderful relaxing spot is open from 9:30am.</p>
+                <p id="PB"><span>OPEN:</span> Monday – Sunday from 9:30am</p>
+            </div>
+            <div id="page1-img">
+                <img width="1920" height="1280" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-cafe.jpg?strip=all&lossy=1&sharp=1&ssl=1" class="attachment-full size-full">
+                <div id="arrow">
+                    <i class="ri-arrow-down-line"></i>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- Page2: -->
+        <div id="page2">
+            <div class="page-container">
+                <h2>Our Golf Lessons</h2>
+                <br>
+                    <div class="h5-heading">
+                        <h5 data-target="box1" class="lesson-heading active">Breakfast</h5>
+                        <h5 data-target="box2" class="lesson-heading">Mains</h5>
+                        <h5 data-target="box3" class="lesson-heading">Sharing Boards</h5>
+                        <h5 data-target="box4" class="lesson-heading">Drinks</h5>
+                      </div>
+                    <br>
+                    <div class="box" id="box1">
+                        <div class="box1-in">
+                          <h4>Breakfasts</h4>
+                            <h6>Served All Day</h6>
+                            <hr>
+                            <p>English Breakfast Baguette <span>£10.00</span></p>
+                            <p>Veggie Breakfast Baguette <span>£7.50</span></p>
+                            <p>Bacon Baguette <span>£6.00</span></p>
+                            <p>Sausage Baguette <span>£6.00</span></p>
+                        </div>
+                        <img id="img1" loading="lazy" width="1024" height="576" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/04/cafe-menu-breakfast-1024x576.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+                    </div>
+    
+                    <div class="box" id="box2" style="display: none;">
+                        <div class="box2-in">
+                          <div class="box2-box" id="box2-box1">
+                            <h4>Baguettes & Wraps</h4>
+                            <hr>
+                            <p>Fish Goujon Wrap <span>£9.50</span></p>
+                            <p>Halloumi Wrap <span>£9.50</span></p>
+                            <p>Southern Fried Chicken Wrap <span>£9.50</span></p>
+                            <p>Cheese & Ham Baguette <span>£7.75</span></p>
+                            <p>Ham Baguette <span>£7.50</span></p>
+                            <p>Tuna Crunch Baguette <span>£7.25</span></p>
+                            <p>Chicken Mayo Baguette <span>£7.00</span></p>
+                            <p>Cheese Baguette <span>£7.00</span></p>
+                            <h6>All served with fries and side salad.</h6>
+                          </div>
+                          <div class="box2-box" id="box2-box2">
+                            <h4>Burgers</h4>
+                            <hr>
+                            <p>Bacon Cheeseburger <span>£10.75</span></p>
+                            <p>Cheeseburger <span>£10.00</span></p>
+                            <p>Southern Fried Chicken Burger <span>£9.75</span></p>
+                            <p>Classic Burger <span>£9.50</span></p>
+                            <p>Moving Mountains Vegan Burger <span>£10.75</span></p>
+                            <h6>All burgers are served with fries & side salad.</h6>
+                          </div>
+                          <div class="box2-box" id="box2-box3">
+                            <h4>Kids Meals</h4>
+                            <hr>
+                            <p>Chicken Goujons <span>£6.00</span></p>
+                            <p>Fish Goujons <span>£6.00</span></p>
+                            <p>Kids Margherita <span>£6.00</span></p>
+                            <h6>Choose a drink: water, apple juice or orange juice</h6>
+                            <img id="img2" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/cafe-menu-e1702553754869-734x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+                          </div>
+                        </div>
+                    </div>
+                    
+                    <div class="box" id="box3" style="display: none;">
+                        <div class="box3-in">
+                            <h4>Sharing Plates</h4>
+                            <hr>
+                            <p>10 Chicken Wings <span>£10.00</span></p>
+                            <p>5 Chicken Wings <span>£6.00</span></p>
+                            <p>5 Buttermilk Chicken Strips <span>£8.00</span></p>
+                            <p>3 Buttermilk Chicken Strips <span>£5.50</span></p>
+                            <p>Nachos <span>£8.50</span></p>
+                            <p>Cheese & Bacon Fries <span>£6.25</span></p>
+                            <p>Loaded Cheesy Fries <span>£6.00</span></p>
+                            <p>Just Fries <span>£4.00</span></p>
+                            <p>Cheesy Garlic Ciabatta <span>£4.00</span></p>
+                            <p>Garlic Bread <span>£3.00</span></p>
+                        </div>
+                        <img id="img3" loading="lazy" width="682" height="1024" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/04/cafe-menu-sharing-682x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+                    </div>
+
+                    <div class="box" id="box4" style="display: none;">
+                      <div class="box4-in">
+                        <div class="box4-box" id="box4-box1">
+                          <h4>Hot Drinks</h4>
+                          <hr>
+                          <p>Hot Chocolate <span>£3.75</span></p>
+                          <p>Latte <span>£3.50</span></p>
+                          <p>Cappuccino <span>£3.50</span></p>
+                          <p>Americano <span>£3.00</span></p>
+                          <p>Herbal Tea <span>£2.25</span></p>
+                          <p>Tea <span>£2.00</span></p>
+                        </div>
+                        <div class="box4-box" id="box4-box2">
+                          <h4>Soft Drinks</h4>
+                          <hr>
+                          <p>Oasis (Summer Fruits/Citrus) <span>£3.00</span></p>
+                          <p>Coke <span>£2.50</span></p>
+                          <p>Diet Coke <span>£2.25</span></p>
+                          <p>Fanta Orange <span>£2.50</span></p>
+                          <p>Sprite <span>£2.50</span></p>
+                          <p>Still Water <span>£2.00</span></p>
+                          <p>Sparkling Water <span>£2.00</span></p>
+                          <p>Orange/Apple Juice Carton <span>£2.00</span></p>
+                          <p>Slushie (Blue Raspberry/Strawberry) <span>£4.00</span></p>
+                        </div>
+                        <div class="box4-box" id="box4-box3">
+                          <h4>Beer & Cider</h4>
+                          <hr>
+                          <p>Heineken 5% <span>£6.00</span></p>
+                          <p>Fosters 4% <span>£5.00</span></p>
+                          <p>Inch’s 4.5% <span>£5.00</span></p>
+                          <img id="img4" loading="lazy"src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/04/cafe-menu-drinks-1024x683.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+                        </div>
+                        </div>
+                      </div>
+
+                      <a href="https://sidcupfamilygolf.com/wp-content/uploads/2023/12/SFG-FOOD-DRINKS-MENU_1123-WEB.pdf"><button id="btn">DOWNLOAD FULL MENU PDF</button></a>   
+            </div>
+  
+        </div>
+
+
+
+
+        <!-- Page3: -->
+        <div id="page3">
+          <div id="page3-img">
+              <img id="img1" decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-square.svg" alt="Dots Decoration" width="190" height="190">
+
+              <img id="img2" loading="lazy" width="682" height="1024" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/cafe-about-1-682x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+
+              <img id="img3" loading="lazy" width="1002" height="1024" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-5-1002x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+          </div>
+
+          <div id="page3-about">
+              <h1>Food And Drink</h1>
+              <p>From coffee to pizzas, refuel between practice and games of crazy golf. Don’t fore-get! There’s even something a little stronger for the adults!</p>
+              <p>With hot tasty meals, relaxing snacks and cool refreshing drinks, take a look at our wide range of food and drink options below.</p>
+          </div>
+      </div>
+
+
+
+
+      <!-- Page4: -->
+      <div id="page4">
+        <h1>EXPLOPRE WHAR ELSE WE DO</h1>
+        <div id="elem">
+            <h2>Toptracer Range</h2>
+            <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-toptracer-1024x683.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+        </div>
+
+        <div id="elem">
+            <h2>CAFE</h2>
+            <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-5-1002x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+        </div>
+
+        <div id="elem">
+            <h2>ADVENTURE GOLF</h2>
+            <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-ag-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+        </div>
+    </div>
+
+
+
+
+    <!-- Footer: -->
+    <div id="footer">
+      <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-footer.svg"alt=""/>
+
+      <div id="f1">
+        <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/logo-white.svg"alt=""/> <br>
+        <a href="#" class="fa fa-facebook"></a>
+        <a href="#" class="fa fa-instagram"></a>
+      </div>
+
+      <div id="f2">
+        <a href="Toptracer Range.html"><h3>Toptracer Range</h3></a>
+        <a href="Adventure Golf.html"><h3>Crazy Golf</h3></a>
+        <a href="Café.html"><h3 id="main1">Café</h3></a>
+      </div>
+
+      <div id="f3">
+        <a href="Events.html"><h3>EVENTS</h3></a>
+        <a href="Golf lessons.html"><h3>GOLF LESSONS</h3></a>
+        <a href="#"><h3>CONTACT US</h3></a>
+    </div>
+
+      <div id="f4">
+          <p>A20, SIDCUP BYPASS</p> <br/>
+          <p>CHISLEHURST </p> <br/>
+          <p>KENT </p> <br/>
+          <p>BR7 6RP </p> <br/>
+          <p>TEL: 0208 309 0181 </p>
+          <a href="https://www.google.co.uk/maps/place/Sidcup+Family+Golf/@51.4315106,0.0771001,15z/data=!4m6!3m5!1s0x47d8abfd060438a7:0x1d7137d3e754b75a!8m2!3d51.4315106!4d0.0771001!16s%2Fg%2F1trqggsk?entry=ttu&g_ep=EgoyMDI1MDIxMi4wIKXMDSoASAFQAw%3D%3D"><h4>GET DIRECTIONS</h4></a>
+      </div>
+
+      <div id="f5"> 
+          <p>Copyright © 2023 Adventure Leisure Ltd. All rights reserved.</p>
+          <a href="#">Privacy Policy</a>&#124; 
+          <a href="#">Terms And Conditions</a>&#124; 
+          <a href="#">Gender Pay Gap</a>
+      </div>
+  </div>
+
+  <img id="Revisit" width="50" src="https://cdn-cookieyes.com/assets/images/revisit.svg" alt="Revisit consent button">
+
+
+    </div>
+  
+
+    <!-- Links of js: -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+
+<script>
+
+//Nav:      
+gsap.to("#nav", {
+    backgroundColor: "#000",
+    duration: 0.5,
+    height: "110px",
+    scrollTrigger: {
+      trigger: "#nav",
+      scroller: "body",
+      // markers:true,
+      start: "top -10%",
+      end: "top -11%",
+      scrub: 1,
+    },
+});
+  
+
+
+//Main:  
+gsap.to("#main", {
+    backgroundColor: "#000",
+    scrollTrigger: {
+      trigger: "#main",
+      scroller: "body",
+      // markers: true,
+      start: "top -25%",
+      end: "top -70%",
+      scrub: 2,
+    },
+});
+
+
+
+
+//Curser:  
+var curser = document.querySelector('#curser')
+document.addEventListener('mousemove',function(dets){
+    curser.style.left = dets.x+30 + 'px';
+    curser.style.top = dets.y + 'px';
+});
+var curserBlur = document.querySelector('#curser-blur')
+document.addEventListener('mousemove',function(dets){
+    curserBlur.style.left = dets.x -200 + 'px';
+    curserBlur.style.top = dets.y -200 + 'px';
+});
+
+
+
+
+//Cricle Button:  
+var h4 = document.querySelectorAll('#nav h4 ,img ,button');
+h4.forEach(function(elem){
+  elem.addEventListener('mouseenter',function(){
+    curser.style.scale = 3;
+    curser.style.border = '1px solid #fff';
+    curser.style.borderRadius = '50%';
+    curser.style.background = 'transparent';
+  })
+});
+var h4 = document.querySelectorAll('#nav h4 ,img ,button');
+h4.forEach(function(elem){
+  elem.addEventListener('mouseleave',function(){
+    curser.style.scale = 1;
+    curser.style.border = '0px solid #95c11e';
+    curser.style.borderRadius = '50%';
+    curser.style.background = '#95c11e';
+    curser.transition =" all linear 0.0s";
+  })
+});
+
+
+
+
+
+//Page2:  
+const headings = document.querySelectorAll('.lesson-heading');
+const boxes = document.querySelectorAll('.box');
+
+headings.forEach(heading => {
+  heading.addEventListener('click', () => {
+    boxes.forEach(box => box.style.display = 'none');
+
+    headings.forEach(h => h.classList.remove('active'));
+
+    heading.classList.add('active');
+
+    const targetId = heading.getAttribute('data-target');
+    const targetBox = document.getElementById(targetId);
+    if (targetBox) targetBox.style.display = 'flex';
+  });
+});
+
+//Page2
+gsap.from(".page-container", {
+  y: 90,
+  opacity: 0,
+  duration: 1,
+  scrollTrigger: {
+    trigger: ".page-container",
+    scroller: "body",
+    // markers:true,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  },
+});
+
+
+
+// Page3:
+gsap.from("#page3-about", {
+  y: 90,
+  opacity: 0,
+  duration: 1,
+  scrollTrigger: {
+    trigger: "#page3-about",
+    scroller: "body",
+    // markers:true,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  },
+});
+gsap.from("#page3-img", {
+  scale: 0.8,
+  duration: 1,
+  // stagger: 0.1,
+  scrollTrigger: {
+    trigger: "#page3-img",
+    scroller: "body",
+    // markers:false,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  }
+});
+
+
+
+
+///Page4:    
+gsap.from("#page4 h1", {
+  y: 100,
+  scrollTrigger: {
+  trigger: "#page4 h1",
+  scroller: "body",
+  // markers:true,
+  start: "top 85%",
+  end: "top 60%",
+  scrub: 3,
+  },
+});
+</script>
+</body>
+</html>

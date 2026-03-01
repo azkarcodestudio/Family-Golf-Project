@@ -1,0 +1,1384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golf lessons. SidCup Family Golf</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <link
+    rel="shortcut icon"
+    href="https://sidcupfamilygolf.com/wp-content/themes/puttosaurus/favicons/favicon-32x32.png"
+    type="image/x-icon"/>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@3.4.0/fonts/remixicon.css"
+    rel="stylesheet"/>
+
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Libre+Caslon+Display&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+    </style>
+
+<style>
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* font-style: italic; */
+    font-family: "PT Serif", serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    color: #fff;
+}
+
+
+
+/* Nav:*/
+#nav{
+    display: flex;
+    /* background:black; */
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+    height: 130px;
+    width: 100%;
+    padding: 0 90px;
+    position: fixed;
+    z-index: 99;
+}
+#nav a{
+    text-decoration: none;
+}
+#nav img{
+    width: 90px;
+    height: 100px;
+    transition: all ease 0.4s;
+}
+#nav img:hover{
+    transform: scale(0.9);
+
+}
+#nav h4{
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.5s;
+    /* background: none; */
+}
+#nav #main{
+    background-color: transparent;
+    color: #95C11E;
+}
+#nav h4:hover{
+    color: #93c016;
+}
+
+#nav #div-btn{
+    margin-left: 30px;
+    gap: 40px;
+}
+#div-btn #btn{
+    width: 160px;
+    height:50px;
+    color: white;
+    background: black;
+    border: 2px solid #95C11E;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 4px;
+    transition: all ease 0.5s;
+    /* transform: translateY(30%); */
+}
+#div-btn #btn:hover{
+    background-color: #95C11E;
+    color:black; 
+    /* transform: translateY(0%); */
+    transform: scale(1.1);
+}
+
+
+
+
+/* Curser:*/
+#curser{
+    background: #95C11E;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: fixed;
+    z-index: 99;
+    transition: all linear 0.2s;
+}
+#curser-blur{
+    background: #96c11e36;
+    width: 400px;
+    height: 400px;
+    filter: blur(50px);
+    border-radius: 50%;
+    position: fixed;
+    z-index: 9;
+    transition: all linear 0.6s;
+}
+
+
+
+
+
+/* Main:*/
+#main{
+    background: rgba(0,0,0,0.37);
+    position: relative;
+}
+
+
+
+
+
+/* Page1:*/
+#page1{
+    background-color: black;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* z-index: 9; */
+}
+#page1-in{
+    width: 35%;
+    height: 100%;
+    position:relative;
+    display: flex;
+    left: 70px;
+    justify-content: center;
+    flex-direction: column;
+    /* align-items: center; */
+    padding: 20px;
+}
+#page1-in h4{
+    position: relative;
+    top: 100px;
+    font-size: 20px;
+    color: #95C11E;
+    line-height: 44px;
+    text-transform: uppercase;
+}
+#page1-in h1{
+    top: 100px;
+    font-size: 80px;
+    padding-bottom: 30px;
+    padding-top: 5px;
+    line-height: 70px;
+    font-weight: 900;
+    text-transform: uppercase;
+    position:relative;
+    color: black;
+    cursor: pointer;
+    -webkit-text-stroke: 2px #95C11E;
+}
+#page1-in h1::before {
+    font-size: 80px;
+  content: "Golf Lessons";
+    position:absolute;
+    z-index: 0;
+    bottom: 26px;
+    right: 6px;
+    color: #fff;
+    -webkit-text-stroke: 0;
+}
+#page1-in p{
+    position: relative;
+    top: 100px;
+    font-size: 20px;
+    line-height: 35px;
+    font-weight: 100;
+    padding-bottom: 30px;
+}
+#page1-img{
+    top: 50px;
+    position: relative;
+    width: 49%;
+}
+#page1-img img{
+    width: 747px ;
+    height: 82vh;
+    border-radius: 20px;
+    object-fit: cover; 
+}
+@keyframes dropAndDisappear {
+  0% { transform: translateY(-50px); opacity: 0; } 
+  50% { transform: translateY(0); opacity: 1; }   
+  100% { transform: translateY(50px); opacity: 0; } 
+}
+#page1-img #arrow {
+  position: relative;
+  z-index: 10;
+  height: 200px;
+  width: 200px;
+  background-color: transparent;
+  border: 2px solid #95c11e;
+  position: absolute;
+  display: flex;
+  right: -7%;
+  bottom: -1%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all ease 0.5s;
+}
+#page1-img #arrow i {
+  font-size: 60px;
+  font-weight: 20;
+  transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  opacity: 1; 
+}
+#page1-img #arrow:hover {
+  scale: 0.5;
+  background-color: #95c11e;
+}
+#page1-img #arrow:hover i {
+  animation: dropAndDisappear 1s ease-in-out infinite;
+}
+
+
+
+
+
+
+/* Page2:*/
+#page2{
+    width: 100%;
+    height: 100vh;
+    background: #000;
+    position: relative;
+}
+#page2 .page-container{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    flex-direction: column;  
+    z-index: 10;
+}
+.page-container h2{
+    position: relative;
+    color: #fff;
+    font-size: 45px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+.h3-heading{
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    margin-top: 10px;
+    font-size: 23px;
+    text-transform: uppercase;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 140px;
+    z-index: 10;
+}
+.box{
+    margin-top: 20px;
+    overflow: hidden;
+    width:80%;
+    height: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    background: #a4d41e;
+    border-radius: 20px;
+    box-shadow: 0px 7px 20px 20px #96c11e1e; 
+}
+
+.box .img{
+    position: relative;
+    margin: 22px;
+    width: 450px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 18px;
+    left: -9px;
+}
+
+.box .box1-in{
+    position: relative;
+    z-index: 40;
+    width: 1100px;
+}
+.box1-in  h4{
+    position: relative;
+    font-size: 25px;
+    letter-spacing: 0.5px;
+    word-spacing: 1px;
+    text-transform: uppercase;
+    top: -40px;
+    color: #000;
+    font-weight: bolder;
+}
+.box1-in p{
+    top: -0px;
+    position: relative;
+    font-size: 18px;
+    color: #000;
+    line-height: 27px;
+    width: 100%;
+    z-index: 40;
+    margin-bottom: 20px;
+    bottom: 50px;
+}
+.box1-in button{
+    position: relative;
+    width: 200px;
+    height:50px;
+    color: white;
+    background: black;
+    border: 2px solid #635601;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 4px;
+    transition: all ease 0.5s;
+    bottom: -40px;
+}
+.box1-in button:hover{
+    background-color: #95C11E;
+    color:black; 
+    transform: scale(1.1);
+}
+.green-div {
+  position: absolute;
+  top: -170px;
+  right: -10px;  
+  z-index: -1;  
+  opacity: 0.5;
+}
+.gree-dots {
+    width: 200px;
+    height: 600px;
+}
+.h3-heading h3 {
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 8px;
+  transition: all 0.3s ease;
+}
+.h3-heading h3.active {
+  color: #95C11E;
+  transform: scale(1.1);
+}
+.h3-heading h3::after {
+  content: '';
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background-color: #95C11E;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  transition: width 0.6s ease;
+}
+.h3-heading h3.active::after {
+  width: 100%;
+}
+#box2 {
+  display: none;
+  animation: fadeInScale 0.7s ease forwards;
+}
+#box3 {
+  display: none;
+  animation: fadeInScale 0.7s ease forwards;
+}
+#box1 {
+  animation: fadeInScale 0.7s ease forwards;
+}
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+
+
+
+/* Page3:*/
+#page3{
+    background: #000;
+    width: 100%;
+    height:80vh;
+}
+#container{
+    /* width: 100%; */
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px; 
+    position: relative;
+    z-index: 10;
+}
+#container #imgg {
+    position: absolute;
+    top: 70px; /* Image ko thoda upar shift karna */
+    left: -290px;
+    width: 70%; /* Ensure full width */
+    z-index: 1; /* Background me rakhne ke liye */
+}
+.centered-container {
+	display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    top: 0px;
+    height: 0vh;
+}
+.link {
+	color: black;
+    cursor: pointer;
+    font-weight: 400;
+	text-decoration: none;
+}
+.link--arrowed {
+    padding: 50px 1px 0px 0px;
+    display: block;
+    margin: 0; 
+	.arrow-icon {
+		position: relative;
+		top: 0px;
+		-webkit-transition: -webkit-transform 0.3s ease;
+		transition: -webkit-transform 0.3s ease;
+		transition: transform 0.3s ease;
+		transition: transform 0.3s ease, -webkit-transform 0.3s ease;
+		vertical-align: top;
+	}
+	.arrow-icon--circle {
+		transition: stroke-dashoffset .3s ease;
+		stroke-dasharray: 95;
+		stroke-dashoffset: 95;
+	}
+	&:hover {
+		.arrow-icon {
+			transform: translate3d(5px, 0, 0);
+		}
+		.arrow-icon--circle {
+			stroke-dashoffset: 0;
+		}
+	}
+}
+.card{
+  position: relative;
+  z-index: 2;
+  height: 55%;
+  width: 40%;
+  /* background-color: blue; */
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  transition: all ease 0.6s;
+}
+#card1 {
+    background-image: url(https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/home-lessons-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1);
+}
+#card2 {
+    background-image: url(https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/03/pro-dan-e1678122206734-1024x645.jpg?strip=all&lossy=1&sharp=1&ssl=1);
+}
+#card1 h1{
+    position: absolute;
+    left: 30px;
+    z-index: 6;
+    bottom: 20px;
+    background: transparent;
+}
+#card1 h3{
+    left: 30px;
+    position: absolute;
+    z-index: 6;
+    bottom: 60px;
+    background: transparent;
+}
+#card2 h1{
+    position: absolute;
+    left: 30px;
+    z-index: 6;
+    bottom: 20px;
+    background: transparent;
+}
+#card2 h3{
+    left: 30px;
+    position: absolute;
+    z-index: 6;
+    bottom: 60px;
+    background: transparent;
+}
+.overlay{
+    background: #95C11E;
+    width: 100%;
+    height: 100%; 
+    color: black;
+    opacity: 0;
+    transition: all ease 0.6s;
+    position: relative;
+    z-index: 10;
+}
+.overlay h4{
+    padding-top: 110px;
+    font-size: 30px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin:10px  30px;
+}
+.overlay p{
+    margin: 5px 30px;
+    font-size: 17px;
+    font-weight: 500;
+    padding:10px ;
+}
+.card:hover .overlay{
+    opacity: 1;
+}
+.card:hover{
+    transform: rotate3d(0,30,30,10deg);
+}
+
+
+
+
+/* Page4:*/
+#page4{
+      width: 100%;
+      height: 100vh;
+      background: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      position: relative;
+      /* z-index: 10; */
+    }
+    #page4 h1 {
+      position: relative;
+      top: -100px;
+      font-size: 45px;
+      font-weight: 900;
+      text-transform: uppercase;
+    }
+    #page4-lineS {
+      top: -70px;
+      position: relative;
+      width: 80%;
+    }
+    #page4-lineS hr {
+      border: 1px solid #95C11E;
+    }
+    #page4-lineS p {
+      z-index: 10;
+      position: relative;
+      height: 70px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+      font-size: 23px;
+      font-weight: bolder;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center; 
+    }
+    #page4-lineS p:hover{
+      color: #95C11E;
+    }
+    #page4-lineS #Questions {
+      position: relative;
+      left: 100px;
+      margin-right: 100px; 
+    }
+    .arrow-up {
+      position: relative;
+      z-index: 10;
+      height: 50px;
+      width: 60px;
+      display: block;
+      border: 2px solid #95C11E;
+      border-radius: 20px;
+      position: relative;
+      cursor: pointer;
+      transition: all 0.5s cubic-bezier(0.25, 1.7, 0.35, 1.5);
+      overflow: hidden;
+    }
+    #up1{
+        position: relative;
+        right: -5px;
+    }
+    #up2{
+        position: relative;
+        right: -606px;
+    }
+    #up3{
+        position: relative;
+        right: -406px;
+    }
+    #up4{
+        position: relative;
+        right: -505px;
+    }
+    .arrow-slide {
+      left: 0;
+      top: -100%;
+      width: 100%;
+      height: 100%;
+      background: #95C11E;
+      position: absolute;
+      display: block;
+      z-index: 0;
+    }
+    .left-arm {
+      position: absolute;
+      z-index: 1;
+      background-color: transparent;
+      top: 25px;
+      left: 10px;
+      width: 20px;
+      display: block;
+      transform: rotate(-45deg);
+    }
+    .left-arm:after {
+      content: "";
+      background-color: #95C11E;
+      width: 20px;
+      height: 1px;
+      display: block;
+      border-radius: 1px;
+      transition: all 0.4s cubic-bezier(0.25, 1.7, 0.35, 1.5);
+      transform-origin: right center;
+      z-index: -1;
+    }
+    .right-arm {
+      position: absolute;
+      z-index: 1;
+      background-color: transparent;
+      top: 25px;
+      left: 24px;
+      width: 20px;
+      display: block;
+      transform: rotate(45deg);
+      border-radius: 2px;
+    }
+    .right-arm:after {
+      content: "";
+      background-color: #95C11E;
+      width: 20px;
+      height: 1px;
+      display: block;
+      border-radius: 1px;
+      transition: all 0.4s cubic-bezier(0.25, 1.7, 0.35, 1.5);
+      transform-origin: left center;
+      z-index: -1;
+    }
+    .arrow-up:hover .left-arm:after {
+      transform: rotate(-20deg);
+    }
+
+    .arrow-up:hover .right-arm:after {
+      transform: rotate(20deg);
+    }
+
+    .arrow-up:hover .arrow-slide {
+      transition: all .5s ;
+      transform: translateY(300%);
+    }
+    /* Hidden Paragraph */
+    .answer {
+      display: none; /* Initially hide the answer */
+      font-size: 18px;
+      color: #fff;
+      margin-top: 10px;
+      margin-left: 130px;
+      margin-bottom: 40px;
+      font-weight: normal;
+      text-transform: none;
+    }
+
+
+
+
+/* Page5:*/    
+#page5 {
+  height: 30vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 70px;
+  position: relative;
+}
+#elem {
+    height: 70%;
+    width: 26%;
+    overflow: hidden;
+    border-radius: 20px;
+    position: relative;
+}
+  
+#elem h2 {
+    height: 100%;
+    width: 100%;
+    background-color: #95c11e; 
+    display: flex;
+    object-fit: cover;
+    color: #000;
+    font-weight: 800;
+    align-items: center;
+    justify-content: center;
+    transition: all ease 0.5s;
+    font-size: 35px;
+    position: absolute;
+    z-index: 10;
+}
+#elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: all ease 0.5s;
+    scale: 1.1;
+}
+#elem:hover h2 {
+    color: #fff;
+    background-color: transparent;
+}
+#elem:hover img {
+    scale: 1;
+}
+#page5 h1{
+    position: absolute;
+    z-index: 10;
+    font-size: 80px;
+    font-weight: 900;
+    top: -23%;
+    -webkit-text-stroke: 1px #fff;
+    color: #000;
+}
+#page5 h1:hover{
+    -webkit-text-stroke: 1px #95C11E;
+}
+
+
+
+
+
+/* Footer:*/
+#footer{
+    height: 40vh;
+    width: 100%;
+    background: linear-gradient(to left bottom, #119f3a 0%, #a3d421 80%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 120px;
+    padding: 0 100px;
+    font-family: "PT Serif", serif;
+}
+#footer #main1{
+  font-size: 22px;
+  font-weight: bolder;
+  color: white;
+  margin-bottom: 5px;
+}
+#footer > img{
+    position: absolute;
+    left: 0;
+    height: 100%;
+    z-index: 0;
+}
+#f1 img{
+    height: 90px;
+    transition: all ease 0.4s;
+}
+#f1 img:hover{
+    transform: scale(0.9);
+
+}
+#f1 .fa {
+    padding: 0;
+    font-size: 30px;
+    font-weight: 900;
+    margin-top: 30px;
+    width: 30px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 0.5s;
+}
+#f1 .fa:hover {
+    opacity: 0.7;
+    color: #fff;
+}
+.fa-facebook {
+    color: #000;
+}
+.fa-instagram{
+    color: #000;
+}
+#f1,
+#f2,
+#f3,
+#f4{
+    width: fit-content;
+    position: relative;
+    z-index: 99;
+}
+#f2 h3{
+    font-size: 22px;
+    font-weight: bolder;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 900;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: all 0.5s;
+}
+#f2 h3:hover{
+    color: #fff;
+}
+#f3 h3{
+  font-size: 22px;
+  font-weight: bolder;
+  white-space: nowrap;
+  text-transform: uppercase;
+  color: #000;
+  font-weight: 800;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: all 0.5s;
+}
+#f3 h3:hover{
+    color: #fff;
+}
+#f4 p{
+    font-size: 1vw;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #000;
+    font-weight: 600;
+    line-height: 3px;
+    margin-bottom: 0px;
+    bottom: 0;
+    cursor: pointer;
+}
+#f4 h4{
+  margin-top: 7px;
+  font-size: 20px;
+  color: #000;
+  cursor: pointer;
+  font-weight: 800;
+  transition: all 0.5s;
+}
+#f4 h4:hover{
+    color: #fff;
+}
+#f5 {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 300;
+    position: absolute;
+    padding: 20px;
+    bottom: 10px;
+    left: 37%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    color: #000;
+    justify-content: center;
+    gap: 10px; 
+    cursor: pointer;
+}
+#f5 p, #f5 a {
+    color: #000;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#f5 a:hover {
+    text-decoration: underline;
+}
+#footer a{
+  text-decoration: none;
+}
+#Revisit {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 50px;
+    height: 50px;
+    background-color: #95C11E;
+    border-radius: 50%;
+    padding: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    /* z-index: 9999; */
+    cursor: pointer;
+}
+</style>
+
+
+</head>
+<body>
+
+
+    <!-- Nav: -->
+    <div id="nav">
+        <a href="indax.html"><img width="98" height="74" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/logo-white.svg" class="attachment-full size-full" alt="SFG Logo" decoding="async" loading="eager"></a>
+        <a href="Toptracer Range.html"><h4>Toptracer Range</h4></a>
+        <a href="Golf lessons.html"><h4 id="main">Golf Lessons</h4></a>
+        <a href="Adventure Golf.html"><h4>Adventure Golf</h4></a>
+        <a href="Café.html"><h4>Café</h4></a>
+        <a href="Events.html"><h4>Events</h4></a>
+
+        <div id="div-btn">
+            <a href="https://bookings.sidcupfamilygolf.com/book"><button id="btn">BOOK RANGE</button></a>
+            <a href="https://www.mrmulligan.com/venues/sidcup"><button id="btn">BOOK GOLF</button></a>
+        </div>
+    </div>
+
+
+
+
+     <!-- Curser: -->
+    <div id="curser"></div>
+    <div id="curser-blur"></div>
+
+
+
+     <!-- Main: -->
+    <div id="main">
+
+
+        <!-- Page1: -->
+        <div id="page1">
+            <div id="page1-in">
+                <h4>Your path to playing golf</h4>
+                <h1>Golf Lessons</h1>
+                <p>Our pros are truly dedicated to your improvement and aim for every student to leave having learnt something and feeling more confident about their golf game.</p>
+                <p>Whether you are beginning your golfing journey or simply looking to improve your game, our PGA qualified professionals offer tailored lessons to best fit your golfing needs.</p>
+            </div>
+            <div id="page1-img">
+                <img width="555" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-lessons.jpg?strip=all&lossy=1&sharp=1&ssl=1">
+                <div id="arrow">
+                    <i class="ri-arrow-down-line"></i>
+                </div>
+            </div>
+        </div>
+
+
+
+        <!-- Page2: -->
+        <div id="page2">
+            <div class="page-container">
+                <h2>Our Golf Lessons</h2>
+                <br>
+                    <div class="h3-heading">
+                        <h3 data-target="box1" class="lesson-heading active">Individual Lessons</h3>
+                        <h3 data-target="box2" class="lesson-heading">Group Lessons</h3>
+                        <h3 data-target="box3" class="lesson-heading">Junior Lessons</h3>
+                      </div>
+                    <br>
+                    <div class="box" id="box1">
+                        <img class="img" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/lessons-individual-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1" alt="Individual Lessons">
+                        <div class="box1-in">
+                          <div class="green-div">
+                            <img class="gree-dots" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="Dots Decoration">
+                          </div>
+                          <h4>Individual Lessons</h4>
+                            <p>Get all the attention you need with a one-to-one lesson.
+                                Your golf coach for one-off sessions or a series of sessions will ensure you focus on what matters to you and your game in order to reach your goals whether it be performance or results based. 
+                            </p>
+                            <button>CONTACT OUR PROS</button>
+                        </div>
+                    </div>
+    
+                    <div class="box" id="box2" style="display: none;">
+                        <img class="img" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/03/lessons-group-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1" alt="Group Lessons">
+                        <div class="box1-in">
+                          <div class="green-div">
+                            <img class="gree-dots" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="Dots Decoration">
+                          </div>
+                          <h4>Group Lessons</h4>
+                            <p>Fancy learning the game with friends? Or want to get involved in a social atmosphere with likeminded players?</p>
+                            <p>Our group sessions are ideal for you. Suitable for beginners and improving golfers, enjoy a bit of friendly competition whilst you learn the beautiful game.</p>
+                            <button>CONTACT OUR PROS</button>
+                        </div>
+                    </div>
+                    
+                    <div class="box" id="box3" style="display: none;">
+                        <img class="img" src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/03/lessons-junior-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1" alt="Junior Lessons">
+                        <div class="box1-in">
+                          <div class="green-div">
+                            <img class="gree-dots" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-side.svg" alt="Dots Decoration">
+                          </div>
+                          <h4>Junior Lessons</h4>
+                            <p>Lessons at Sidcup Family Golf can be tailored to any age or ability, designed to help your child to not only learn golf but, essential social skills and above all…have fun!</p>
+                            <p>We have the perfect facilities to develop young players, from complete beginners through to elite youth performance.</p>
+                           <button>CONTACT OUR PROS</button>
+                        </div>
+                    </div>
+            </div>  
+        </div>
+
+
+
+
+        <!-- Page3: -->
+        <div id="page3">
+            <div id="container">
+                <img id="imgg" decoding="async" loading="lazy" src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-white.svg" alt="Dots Decoration" width="2000" height="161">
+                <div class="card" id="card1">
+                    <h3>PGA PROFESSIONAl</h3>
+                    <h1>Joey Carlisle</h1>
+                    <div class="overlay">
+                        <section class="centered-container">
+                            <a class="link link--arrowed" href="#">
+                                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 32 32">
+                                    <g fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round" stroke-miterlimit="10">
+                                        <circle class="arrow-icon--circle" cx="16" cy="16" r="15.12"></circle>
+                                        <path class="arrow-icon--arrow" d="M16.14 9.93L22.21 16l-6.07 6.07M8.23 16h13.98"></path>
+                                    </g>
+                                </svg>
+                            </a>
+                        </section>                        
+                        <h4>Joey Carlisle</h4>
+                        <p>20 years’ experience <br>
+                            Additional Golf Qualifications including SAM Putt Lab <br>
+                            My Swing Body 3D – FlightScope
+                        </p>
+                        <p>Call 07736775971 or email joeycarlisle@hotmail.com</p>
+                    </div>
+                </div>
+                <div class="card" id="card2">
+                    <h3>PGA PROFESSIONAl</h3>
+                    <h1>Dan Rickett</h1>
+                    <h1></h1>
+                    <div class="overlay">
+                        <section class="centered-container">
+                            <a class="link link--arrowed" href="#">
+                                <svg class="arrow-icon" xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 32 32">
+                                    <g fill="none" stroke="#000" stroke-width="1.5" stroke-linejoin="round" stroke-miterlimit="10">
+                                        <circle class="arrow-icon--circle" cx="16" cy="16" r="15.12"></circle>
+                                        <path class="arrow-icon--arrow" d="M16.14 9.93L22.21 16l-6.07 6.07M8.23 16h13.98"></path>
+                                    </g>
+                                </svg>
+                            </a>
+                        </section>            
+                        <h4>Dan Rickett</h4>
+                        <p>21 years’ experience <br>
+                            FlightScope <br>
+                            Golf Psychology
+                        </p>
+                        <p>Please call 0208 309 0181 or <br> email enquiry@danrickettgolf.co.uk
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- Page4: -->
+        <div id="page4">
+            <h1>Frequently Asked Questions</h1>
+            <div id="page4-lineS">
+              <hr>
+              <p>01
+                <span id="Questions">Is equipment provided for the lesson? Are balls included in the lesson?</span>
+                <a class="arrow-up" id="up1">
+                  <span class="left-arm"></span>
+                  <span class="right-arm"></span>
+                  <span class="arrow-slide"></span>
+                </a>
+              </p>
+              <div class="answer" id="answer1">Yes, if you don’t have your own clubs we can provide all the equipment needed. However, balls for the lesson will have to be purchased separately.</div>
+              <hr>
+              <p>02
+                <span id="Questions">Where are lessons taken?</span>
+                <a class="arrow-up" id="up2">
+                  <span class="left-arm"></span>
+                  <span class="right-arm"></span>
+                  <span class="arrow-slide"></span>
+                </a>
+              </p>
+              <div class="answer" id="answer2">Lessons will be undertaken in designated private teaching areas. Short game lessons are also available and will take place in the short game area and includes lessons on putting, chipping, pitching and bunker play.</div>
+              <hr>
+              <hr>
+              <p>03
+                <span id="Questions">Will technology be used in each lesson?</span>
+                <a class="arrow-up" id="up3">
+                  <span class="left-arm"></span>
+                  <span class="right-arm"></span>
+                  <span class="arrow-slide"></span>
+                </a>
+              </p>
+              <div class="answer" id="answer3">Yes, a mix of 3D flightscope and 2D video work will be used depending on your requirements.</div>
+              <hr>
+              <p>04
+                <span id="Questions">Do you do lessons in the evening?</span>
+                <a class="arrow-up" id="up4">
+                  <span class="left-arm"></span>
+                  <span class="right-arm"></span>
+                  <span class="arrow-slide"></span>
+                </a>
+              </p>
+              <div class="answer" id="answer4">Yes, the range is floodlit and open until 10pm weekdays.</div>
+              <hr>
+            </div>
+        </div>
+
+
+
+
+        <!-- Page5: -->
+        <div id="page5">
+            <h1>EXPLOPRE WHAR ELSE WE DO</h1>
+            <div id="elem">
+                <h2>Toptracer Range</h2>
+                <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-toptracer-1024x683.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+            </div>
+
+            <div id="elem">
+                <h2>CAFE</h2>
+                <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/hero-5-1002x1024.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+            </div>
+
+            <div id="elem">
+                <h2>ADVENTURE GOLF</h2>
+                <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/page-ag-1024x682.jpg?strip=all&lossy=1&sharp=1&ssl=1"alt=""/>
+            </div>
+        </div>
+
+
+
+
+        <!-- Footer: -->
+        <div id="footer">
+            <img src="https://eiwgew27fhz.exactdn.com/wp-content/themes/puttosaurus/img/dots-footer.svg"alt=""/>
+  
+            <div id="f1">
+              <img src="https://eiwgew27fhz.exactdn.com/wp-content/uploads/2023/02/logo-white.svg"alt=""/> <br>
+              <a href="#" class="fa fa-facebook"></a>
+              <a href="#" class="fa fa-instagram"></a>
+            </div>
+  
+            <div id="f2">
+              <a href="Toptracer Range.html"><h3>Toptracer Range</h3></a>
+              <a href="Adventure Golf.html"><h3>Crazy Golf</h3></a>
+              <a href="Café.html"><h3>Café</h3></a>
+            </div>
+  
+            <div id="f3">
+              <a href="Events.html"><h3>EVENTS</h3></a>
+              <a href="Golf lessons.html"><h3 id="main1">GOLF LESSONS</h3></a>
+              <a href="#"><h3>CONTACT US</h3></a>
+          </div>
+  
+            <div id="f4">
+                <p>A20, SIDCUP BYPASS</p> <br/>
+                <p>CHISLEHURST </p> <br/>
+                <p>KENT </p> <br/>
+                <p>BR7 6RP </p> <br/>
+                <p>TEL: 0208 309 0181 </p>
+                <a href="https://www.google.co.uk/maps/place/Sidcup+Family+Golf/@51.4315106,0.0771001,15z/data=!4m6!3m5!1s0x47d8abfd060438a7:0x1d7137d3e754b75a!8m2!3d51.4315106!4d0.0771001!16s%2Fg%2F1trqggsk?entry=ttu&g_ep=EgoyMDI1MDIxMi4wIKXMDSoASAFQAw%3D%3D"><h4>GET DIRECTIONS</h4></a>
+            </div>
+  
+            <div id="f5"> 
+                <p>Copyright © 2023 Adventure Leisure Ltd. All rights reserved.</p>
+                <a href="#">Privacy Policy</a>&#124; 
+                <a href="#">Terms And Conditions</a>&#124; 
+                <a href="#">Gender Pay Gap</a>
+            </div>
+        </div>
+        <img id="Revisit" width="50" src="https://cdn-cookieyes.com/assets/images/revisit.svg" alt="Revisit consent button">
+
+
+    </div>
+
+
+
+    <!-- Links of js: -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+
+
+<script>
+
+//Nav:      
+gsap.to("#nav", {
+    backgroundColor: "#000",
+    duration: 0.5,
+    height: "110px",
+    scrollTrigger: {
+      trigger: "#nav",
+      scroller: "body",
+      // markers:true,
+      start: "top -10%",
+      end: "top -11%",
+      scrub: 1,
+    },
+});
+  
+
+
+//Main:  
+gsap.to("#main", {
+    backgroundColor: "#000",
+    scrollTrigger: {
+      trigger: "#main",
+      scroller: "body",
+      // markers: true,
+      start: "top -25%",
+      end: "top -70%",
+      scrub: 2,
+    },
+});
+
+
+
+
+//Curser:  
+var curser = document.querySelector('#curser')
+document.addEventListener('mousemove',function(dets){
+    curser.style.left = dets.x+30 + 'px';
+    curser.style.top = dets.y + 'px';
+});
+var curserBlur = document.querySelector('#curser-blur')
+document.addEventListener('mousemove',function(dets){
+    curserBlur.style.left = dets.x -200 + 'px';
+    curserBlur.style.top = dets.y -200 + 'px';
+});
+
+
+
+
+//Cricle Button:  
+var h4 = document.querySelectorAll('#nav h4 ,img ,button');
+h4.forEach(function(elem){
+  elem.addEventListener('mouseenter',function(){
+    curser.style.scale = 3;
+    curser.style.border = '1px solid #fff';
+    curser.style.borderRadius = '50%';
+    curser.style.background = 'transparent';
+  })
+});
+var h4 = document.querySelectorAll('#nav h4 ,img ,button');
+h4.forEach(function(elem){
+  elem.addEventListener('mouseleave',function(){
+    curser.style.scale = 1;
+    curser.style.border = '0px solid #95c11e';
+    curser.style.borderRadius = '50%';
+    curser.style.background = '#95c11e';
+    curser.transition =" all linear 0.0s";
+  })
+});
+
+
+
+
+//Page2:  
+const headings = document.querySelectorAll('.lesson-heading');
+const boxes = document.querySelectorAll('.box');
+
+headings.forEach(heading => {
+  heading.addEventListener('click', () => {
+    boxes.forEach(box => box.style.display = 'none');
+
+    headings.forEach(h => h.classList.remove('active'));
+
+    heading.classList.add('active');
+
+    const targetId = heading.getAttribute('data-target');
+    const targetBox = document.getElementById(targetId);
+    if (targetBox) targetBox.style.display = 'flex';
+  });
+});
+
+//Page2
+gsap.from(".page-container", {
+  y: 90,
+  opacity: 0,
+  duration: 1,
+  scrollTrigger: {
+    trigger: ".page-container",
+    scroller: "body",
+    // markers:true,
+    start: "top 70%",
+    end: "top 65%",
+    scrub: 2,
+  },
+});
+
+
+//Page4:  
+function toggleAnswer(buttonId, answerId) {
+      const button = document.getElementById(buttonId);
+      const answer = document.getElementById(answerId);
+
+      button.addEventListener('click', function() {
+        // Toggle the visibility of the answer
+        if (answer.style.display === 'block') {
+          answer.style.display = 'none'; // Hide answer
+        } else {
+          answer.style.display = 'block'; // Show answer
+        }
+      });
+    }
+    // Attach event listeners to buttons
+    toggleAnswer('up1', 'answer1');
+    toggleAnswer('up2', 'answer2');
+    toggleAnswer('up3', 'answer3');
+    toggleAnswer('up4', 'answer4');
+
+
+
+
+//Pag5:      
+gsap.from("#page5 h1", {
+  y: 50,
+  scrollTrigger: {
+  trigger: "#page5 h1",
+  scroller: "body",
+  // markers:true,
+  start: "top 75%",
+  end: "top 70%",
+  scrub: 3,
+  },
+});
+
+
+
+</script>
+</body>
+</html>
